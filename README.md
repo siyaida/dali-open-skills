@@ -229,7 +229,7 @@ read the same prompt files.
 
 ## Real output, not mockups
 
-Captured on a local machine from this repository's own examples. No retouching.
+Captured on a local machine from this repository's own examples, as they ship.
 
 <img src="assets/readme/proof/maison-nadi-scroll.webp" width="100%" alt="Scrolling through the Maison Nadi example site: a fragrance-for-linen story told in full-screen beats">
 <p align="center"><sub><b>product-to-cinematic-site</b>&nbsp;·&nbsp;the Maison Nadi example, built from <a href="skills/product-to-cinematic-site/examples/maison-nadi/"><code>examples/maison-nadi</code></a> and scrolled in Chromium.<br>The two film beats show labelled placeholders: the example ships without its paid video frames.</sub></p>
@@ -238,7 +238,7 @@ Captured on a local machine from this repository's own examples. No retouching.
 <tr>
 <td width="50%" valign="top">
 <img src="assets/readme/proof/3d-starter.webp" width="100%" alt="The 3d-websites starter scene running in a browser">
-<br><sub><b>3d-websites</b>&nbsp;·&nbsp;a starter from <a href="skills/3d-websites/"><code>skills/3d-websites</code></a>, as shipped</sub>
+<br><sub><b>3d-websites</b>&nbsp;·&nbsp;the vanilla Vite starter from <a href="skills/3d-websites/"><code>skills/3d-websites</code></a>, rendered live in WebGL</sub>
 </td>
 <td width="50%" valign="top">
 <img src="assets/readme/proof/seo-audit-terminal.svg" width="100%" alt="Terminal output of seo-geo-audit run against the local Maison Nadi build">
