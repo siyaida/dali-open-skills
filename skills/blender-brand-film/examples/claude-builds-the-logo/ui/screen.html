@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- Laptop screen for "Claude builds the logo". Deterministic: no clocks, no CSS animation.
+     The renderer calls window.init(constants) once, then window.setFrame(f) per film frame, and screenshots. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Brand"; font-weight: 400; src: url("../assets/fonts/Inter-Regular.ttf"); }
+  @font-face { font-family: "Brand"; font-weight: 700; src: url("../assets/fonts/Inter-Bold.ttf"); }
+  :root { --ink: #11141B; --fg: #ECEEF3; --muted: #8C93A3; --accent: #5B8CFF; --border: #2A2F3B; --paper: #F6F4EF; }
+  html, body { margin: 0; width: 1920px; height: 1200px; overflow: hidden; background: #000; }
+  #screen { position: absolute; inset: 0; background: var(--ink); overflow: hidden; }
+  #glow { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 50% 46%, #1b2233 0%, var(--ink) 70%); }
+  #bar { position: absolute; left: 0; right: 0; top: 0; height: 64px; display: flex; align-items: center; gap: 14px; padding: 0 34px;
+         font: 400 24px "Brand", system-ui, sans-serif; color: var(--muted); border-bottom: 1px solid var(--border); box-sizing: border-box; }
+  #bar i { width: 14px; height: 14px; border-radius: 50%; background: var(--border); display: inline-block; }
+  #bar span { margin-left: 18px; letter-spacing: .02em; }
+  #line { position: absolute; left: 150px; right: 150px; top: 500px; font: 700 104px/1.15 "Brand", system-ui, sans-serif; letter-spacing: -0.02em;
+          color: var(--fg); white-space: pre; transform-origin: 0 50%; }
+  #caret { display: inline-block; width: 8px; height: 104px; margin-left: 10px; background: var(--accent); vertical-align: -14px; border-radius: 2px; }
+  #board { position: absolute; left: 310px; top: 230px; width: 1300px; height: 800px; background: var(--paper); border-radius: 14px;
+           box-shadow: 0 40px 120px rgba(0,0,0,.55); transform-origin: 50% 50%; overflow: hidden; }
+  #board .guide { position: absolute; background: rgba(91,140,255,.22); }
+  #logo { position: absolute; left: 130px; top: 205px; width: 1040px; }
+  #wipe { position: absolute; inset: 0; }
+  #black { position: absolute; inset: 0; background: #000; }
+</style>
+</head>
+<body>
+<div id="screen">
+  <div id="glow"></div>
+  <div id="bar"><i></i><i></i><i></i><span>idea.txt</span></div>
+  <div id="line"><span id="txt"></span><span id="caret"></span></div>
+  <div id="board">
+    <div class="guide" id="g1" style="left:0;right:0;top:185px;height:1px"></div>
+    <div class="guide" id="g2" style="left:0;right:0;top:615px;height:1px"></div>
+    <div class="guide" id="g3" style="top:0;bottom:0;left:130px;width:1px"></div>
+    <div class="guide" id="g4" style="top:0;bottom:0;left:1170px;width:1px"></div>
+    <div id="wipe"><img id="logo" src="../assets/logo_traced.svg"></div>
+  </div>
+</div>
+<div id="black"></div>
+<script>
+  let F = null;                                   // film constants, injected by the renderer
+  const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+  const ease = t => { t = clamp(t); return t * t * (3 - 2 * t); };
+  const out3 = t => 1 - Math.pow(1 - clamp(t), 3);
+  const $ = id => document.getElementById(id);
+  window.init = film => { F = film; };
+  window.setFrame = f => {
+    $("black").style.opacity = 1 - ease((f - F.SCREEN_WAKE) / 14);          // wake from sleep
+    let text = "";
+    for (const [fr, ch] of F.TYPING) if (fr <= f) text += ch;               // typed line, from film.TYPING
+    $("txt").textContent = text;
+    const typing = f >= F.TYPE_START - 2 && f <= F.TYPE_END + 4;
+    const blinkOn = typing || (Math.floor((f - F.SCREEN_WAKE) / 12) % 2 === 0);
+    const k = ease((f - F.LOGO_ON_SCREEN) / 16);            // line lifts away
+    const b = out3((f - F.LOGO_ON_SCREEN - 6) / 22);        // board arrives
+    const w = ease((f - F.LOGO_ON_SCREEN - 14) / 26);       // logo wipes in
+    const g = 1 - ease((f - F.LOGO_SETTLED + 14) / 14);     // guides retire
+    $("caret").style.opacity = blinkOn ? 1 - k : 0;
+    $("line").style.transform = `translate(${-90 * k}px, ${-388 * k}px) scale(${1 - 0.69 * k})`;
+    $("line").style.color = k > 0 ? `rgba(140,147,163,${1 - 0.15 * k})` : "";
+    $("bar").style.opacity = 1 - 0.4 * k;
+    $("board").style.opacity = b;
+    $("board").style.transform = `translateY(${40 * (1 - b)}px) scale(${0.94 + 0.06 * b})`;
+    $("wipe").style.clipPath = `inset(0 ${100 * (1 - w)}% 0 0)`;
+    for (const id of ["g1", "g2", "g3", "g4"]) $(id).style.opacity = b * g;
+  };
+</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+# Delivery hub for one brand pack. build.py writes this file into _deploy/ with the base line filled in.
+# Deploy from _deploy/ only, and always name the site: netlify deploy --site <SITE_ID>
+# Only public/ is published. The gate and its hashes (netlify/) are bundled as an edge function, never served.
+
+[build]
+{{BASE_LINE}}
+  publish = "public"
+  edge_functions = "netlify/edge-functions"
+  command = ""
+
+# The two-level gate on every path (netlify/edge-functions/gate.js).
+[[edge_functions]]
+  function = "gate"
+  path = "/*"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/_gate/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/downloads/files/docs/*"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+# View-level media is revalidated on every use, so a picture or video the page already loaded cannot be
+# opened on its own from the browser cache: the request reaches the gate, which sends document
+# navigations back to the hub.
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "private, no-cache"
+    Vary = "Sec-Fetch-Dest"
+
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    Cache-Control = "private, no-store"

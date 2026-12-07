@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro'
+import { site } from '../data/site.js'
+
+// Border at 60% graphite: about 4:1 against white, above the 3:1 that WCAG 1.4.11 asks for
+// when the border is the only thing that shows where the field is.
+const field = 'mt-1 block w-full min-h-11 rounded-md border border-graphite/60 bg-white px-3 py-2'
+---
+<Base title="Contact" description="Ask Orme Construction for a quote or a site visit.">
+  <div class="mx-auto grid max-w-5xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-[1fr_2fr]">
+    <div>
+      <h1 class="text-4xl font-extrabold tracking-tight">Contact</h1>
+      <p class="mt-4">Tell us about the site and the timing. We answer within two working days.</p>
+      <p class="mt-6">
+        <a class="font-semibold text-safety-ink underline" href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a><br />
+        <a class="font-semibold text-safety-ink underline" href={`mailto:${site.email}`}>{site.email}</a>
+      </p>
+    </div>
+
+    <!-- Netlify Forms: detected at deploy time from this static HTML.
+         New Netlify sites have form detection OFF: enable it (Forms > Enable form detection), then redeploy. -->
+    <form name="contact" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="company-website" class="space-y-5">
+      <input type="hidden" name="form-name" value="contact" />
+      <p class="hidden" aria-hidden="true">
+        <label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off" /></label>
+      </p>
+      <div>
+        <label for="name" class="font-medium">Name</label>
+        <input id="name" name="name" class={field} autocomplete="name" required />
+      </div>
+      <div>
+        <label for="email" class="font-medium">Email</label>
+        <input id="email" name="email" type="email" class={field} autocomplete="email" required />
+      </div>
+      <div>
+        <label for="phone" class="font-medium">Phone <span class="font-normal text-graphite/75">(optional)</span></label>
+        <input id="phone" name="phone" type="tel" class={field} autocomplete="tel" />
+      </div>
+      <div>
+        <label for="message" class="font-medium">Your project</label>
+        <p id="message-hint" class="text-sm text-graphite/75">Location, type of building, rough dates.</p>
+        <textarea id="message" name="message" rows="5" class={field} aria-describedby="message-hint" required></textarea>
+      </div>
+      <button type="submit" class="inline-flex min-h-12 items-center rounded-md bg-safety px-6 font-semibold text-graphite hover:bg-safety/90">Send</button>
+    </form>
+  </div>
+</Base>

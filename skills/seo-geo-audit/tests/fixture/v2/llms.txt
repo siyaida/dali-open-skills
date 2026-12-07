@@ -1,0 +1,15 @@
+# Lumora
+
+> Lumora (لومورا) is a small, independent AI product studio. Arabic first, then English. "Ideas, built in light."
+
+Lumora designs, builds and launches AI products with product teams. Facts on this page are kept in step with the website.
+
+## Pages
+
+- [Home (Arabic)](https://lumora.example/): what we do, in Arabic
+- [Home (English)](https://lumora.example/en): the English twin
+- [Pricing](https://lumora.example/pricing): product review $29 per session, monthly retainer $99
+
+## Optional
+
+- [About](https://lumora.example/about): the team and how we work

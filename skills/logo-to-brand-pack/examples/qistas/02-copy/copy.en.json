@@ -1,0 +1,119 @@
+{
+  "_note": "Trimmed example (a real run has about 1,000 key paths). Same key paths as copy.ar.json. Fictional firm.",
+  "brand": {
+    "name": "Qistas Law Firm",
+    "tagline": "Measured counsel.",
+    "promise": "We weigh every clause before we advise, and tell you plainly where the weight lies.",
+    "secondary_line": "Business law, clearly.",
+    "to_confirm": [
+      { "key": "brand.tagline", "basis": "drafted by the copy agent" },
+      { "key": "brand.promise", "basis": "drafted by the copy agent" },
+      { "key": "profile.about.body[1]", "basis": "operating commitment drafted; the firm publishes no fee policy" },
+      { "key": "profile.services.items[2]", "basis": "arbitration representation: one directory listing, scope not described" }
+    ]
+  },
+  "profile": {
+    "cover": { "title": "Qistas Law Firm", "subtitle": "Company profile" },
+    "about": {
+      "heading": "About us",
+      "lead": "Qistas is a commercial law firm that has worked with businesses since 2019.",
+      "body": [
+        "We advise companies on how they are formed, how they contract and how they settle disputes, and we follow each matter from the first call to the close.",
+        "We write in language a client can act on, and we agree fees before work starts."
+      ],
+      "facts": [
+        { "label": "Founded", "value": "2019" },
+        { "label": "Working languages", "value": "Arabic and English" }
+      ]
+    },
+    "values": {
+      "heading": "Our values",
+      "items": [
+        { "name": "Clarity", "meaning": "We say what we mean, and write what can be acted on." },
+        { "name": "Precision", "meaning": "Every clause is read twice before it is signed." },
+        { "name": "Discretion", "meaning": "Client files stay in our hands." }
+      ]
+    },
+    "services": {
+      "heading": "Practice areas",
+      "items": [
+        {
+          "id": "corporate",
+          "name": "Company formation and governance",
+          "promise": "A company built on sound footing from day one.",
+          "points": ["Choosing the legal form and setting up the entity", "Articles of association and shareholder agreements", "Annual governance requirements"]
+        },
+        {
+          "id": "contracts",
+          "name": "Commercial contracts",
+          "promise": "Contracts read before they are signed.",
+          "points": ["Drafting supply, services and agency agreements", "Reviewing contracts before signature", "Negotiating terms on the client's behalf"]
+        },
+        {
+          "id": "arbitration",
+          "name": "Commercial arbitration and dispute settlement",
+          "promise": "When a dispute starts, we weigh the options before the first move.",
+          "points": ["Assessing the dispute and the routes to settle it", "Representation in commercial arbitration", "Negotiated settlement and mediation"]
+        }
+      ]
+    },
+    "team": {
+      "heading": "The team",
+      "groups": ["Partners", "Lawyers and counsel", "Legal and administrative support"],
+      "note": "The team works in Arabic and English."
+    },
+    "contact": {
+      "heading": "Contact",
+      "channels": [
+        { "type": "phone", "label": "Phone", "value": "+1 555 0101" },
+        { "type": "email", "label": "E-mail", "value": "hello@qistas.example" },
+        { "type": "web", "label": "Website", "value": "qistas.example" }
+      ]
+    },
+    "location": {
+      "heading": "Head office",
+      "address_lines": ["Level 9, Example Tower", "12 Harbour Road"],
+      "map_note": "Illustrative map, not to scale."
+    }
+  },
+  "website": {
+    "meta": {
+      "title": "Qistas Law Firm | Measured counsel",
+      "description": "A commercial law firm: company formation, commercial contracts and commercial arbitration. In Arabic and English."
+    },
+    "nav": ["About", "Practice areas", "FAQ", "Contact"],
+    "hero": {
+      "headline": "Legal advice, weighed.",
+      "subhead": "We work with companies on how they are formed, how they contract and how they settle disputes, and we tell them plainly where the weight lies.",
+      "cta_primary": "Book a consultation",
+      "cta_secondary": "Practice areas"
+    },
+    "faq": {
+      "heading": "Questions we hear often",
+      "note": "General answers for orientation only, not legal advice. Every case has its own facts.",
+      "items": [
+        { "q": "When should a contract be reviewed before I sign it?", "a": "Whenever it runs for a long time, sets liability or compensation, or binds you to exclusivity. A review before signature costs less than a dispute after it." },
+        { "q": "How does arbitration differ from going to court?", "a": "Both parties agree to arbitration, in the contract or after the dispute arises, and choose the arbitrators and the procedure. The arbitration clause deserves care: it decides the whole path of a dispute." }
+      ]
+    },
+    "contact": {
+      "heading": "Tell us about your matter",
+      "form": {
+        "name": "Name",
+        "email": "E-mail",
+        "message": "How can we help?",
+        "submit": "Send",
+        "errors": { "required": "This field is required.", "email": "Enter a valid e-mail address." }
+      }
+    }
+  },
+  "film": {
+    "beats": [
+      { "time": "0-7", "vo": "Every business decision carries weight.", "title": "Every decision has weight" },
+      { "time": "7-15", "vo": "When you form a company, when you sign, and when a dispute begins.", "title": "Formation · Contracts · Disputes" },
+      { "time": "15-24", "vo": "We read every clause twice, and tell you plainly where the weight lies.", "title": "We read twice" }
+    ],
+    "drop_first": "and when a dispute begins",
+    "closing": "Qistas Law Firm. Measured counsel."
+  }
+}

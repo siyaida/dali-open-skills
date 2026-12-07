@@ -1,0 +1,15 @@
+{
+  "_note": "Deck theme for the fictional brand Fieldnote. Same shape as a brand file: colors + fonts.",
+  "colors": {
+    "background": "#FFFFFF",
+    "text": "#0F2A44",
+    "primary": "#0F2A44",
+    "accent": "#3DD6B5"
+  },
+  "fonts": {
+    "latin": "Arial",
+    "arabic": "Arial",
+    "mono": "Consolas"
+  },
+  "cover_dark": true
+}

@@ -1,0 +1,52 @@
+{
+  "_note": "Fictional Apollo bulk-enrichment output (shape simplified). People and companies are invented; domains use .example.",
+  "matches": [
+    {
+      "id": "ap-p-001", "first_name": "Lena", "last_name": "Vogt", "title": "Head of Operations",
+      "email": "lena.vogt@alpenrand.example", "linkedin_url": "https://www.linkedin.com/in/lena-vogt-demo/",
+      "city": "Munich", "country": "Germany",
+      "organization": { "id": "ap-o-01", "name": "Alpenrand Logistik", "primary_domain": "alpenrand.example",
+        "website_url": "https://www.alpenrand.example", "city": "Munich", "country": "Germany",
+        "estimated_num_employees": 140, "annual_revenue": 21000000, "industry": "logistics" }
+    },
+    {
+      "id": "ap-p-002", "first_name": "Jonas", "last_name": "Keller", "title": "CTO",
+      "email": "jonas@brightdent.example", "linkedin_url": "https://linkedin.com/in/jonas-keller-demo",
+      "city": "Vienna", "country": "Austria",
+      "organization": { "id": "ap-o-02", "name": "Brightdent Clinics", "primary_domain": "brightdent.example",
+        "city": "Vienna", "country": "Austria", "estimated_num_employees": 60, "industry": "dental clinic" }
+    },
+    {
+      "id": "ap-p-003", "first_name": "Mara", "last_name": "Steiner", "title": "Managing Director",
+      "email": "mara.steiner@kornfeld.example", "linkedin_url": "https://www.linkedin.com/in/mara-steiner-demo",
+      "city": "Zurich", "country": "Switzerland",
+      "organization": { "id": "ap-o-03", "name": "Kornfeld Immobilien", "primary_domain": "kornfeld.example",
+        "city": "Zurich", "country": "Switzerland", "industry": "real estate" }
+    },
+    {
+      "id": "ap-p-004", "first_name": "Hugo", "last_name": "Marchand", "title": "COO",
+      "email": "hugo@quaiouest.example", "city": "Lyon", "country": "France",
+      "organization": { "id": "ap-o-04", "name": "Quai Ouest", "primary_domain": "quaiouest.example", "country": "France" }
+    },
+    {
+      "id": "ap-p-005", "first_name": "Ira", "last_name": "Novak", "title": "Founder",
+      "email": "ira@nimbusbau.example",
+      "organization": { "id": "ap-o-05", "name": "Nimbus Bau", "primary_domain": "nimbusbau.example" }
+    },
+    {
+      "id": "ap-p-001", "first_name": "Lena", "last_name": "Vogt", "title": "Head of Operations",
+      "email": "lena.vogt@alpenrand.example", "country": "Germany",
+      "organization": { "name": "Alpenrand Logistik", "primary_domain": "alpenrand.example", "country": "Germany" }
+    },
+    {
+      "id": "ap-p-007", "first_name": "Tobias", "last_name": "Brandt", "title": "Procurement Lead",
+      "country": "Germany",
+      "organization": { "id": "ap-o-07", "name": "Westwerk", "primary_domain": "westwerk.example", "country": "Germany" }
+    },
+    {
+      "id": "ap-p-008", "first_name": "Sofie", "last_name": "Albers", "title": "CFO",
+      "email": "sofie.albers@helio-de.example", "country": "Germany",
+      "organization": { "id": "ap-o-08", "name": "Helio Systems", "primary_domain": "helio-de.example", "country": "Germany" }
+    }
+  ]
+}

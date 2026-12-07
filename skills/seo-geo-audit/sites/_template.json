@@ -1,0 +1,17 @@
+{
+  "name": "Your site",
+  "canonical_host": "https://www.your-site.example",
+  "urls": ["/", "/pricing", "/about"],
+  "sitemap_sample": 3,
+  "max_pages": 8,
+  "min_text": 500,
+  "brand_names": ["Your Brand"],
+  "forbidden_hosts": ["staging.your-site.example", "dev.your-site.example"],
+  "alt_hosts": null,
+  "ai_policy": {"search": "allow", "user": "allow", "training": "any"},
+  "locale": null,
+  "pricing": null,
+  "backlog_csv": null,
+  "ticket_map": {},
+  "skip_checks": []
+}

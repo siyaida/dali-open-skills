@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" role="img" aria-label="Lumora">
+  <!-- Placeholder studio mark for the fictional studio Lumora. Replace it with your own logo
+       (set "studio.logo" in hub.config.json). Text is live on purpose: this file is a stand-in. -->
+  <circle cx="24" cy="24" r="15" fill="none" stroke="#11141B" stroke-width="3"/>
+  <path d="M24 9v30M15 13l18 22" stroke="#5B8CFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="24" r="4" fill="#F2B84B"/>
+  <text x="50" y="32" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#11141B" letter-spacing="0.5">Lumora</text>
+</svg>

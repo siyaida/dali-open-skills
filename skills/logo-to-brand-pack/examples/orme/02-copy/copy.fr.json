@@ -1,0 +1,77 @@
+{
+  "_note": "Exemple réduit. Mêmes chemins de clés que copy.en.json et copy.ar.json. Données factices : voir 00-source/dummy-facts.json et facts-map.json.",
+  "brand": {
+    "name": "Orme Construction",
+    "tagline": "Bâtir juste.",
+    "promise": "Un objectif clair, fixé avec vous, tenu joint après joint.",
+    "to_confirm": [
+      { "key": "brand.tagline", "basis": "rédigé par l'agent copy" },
+      { "key": "brand.promise", "basis": "rédigé par l'agent copy" }
+    ]
+  },
+  "profile": {
+    "about": {
+      "heading": "Qui sommes-nous",
+      "lead": "Depuis 2009, Orme Construction bâtit, structure et rénove avec 58 personnes et sept équipes de chantier.",
+      "facts": [
+        { "label": "Année de création", "value": "2009" },
+        { "label": "Opérations livrées", "value": "140" },
+        { "label": "Surface construite", "value": "185 000 m²" }
+      ]
+    },
+    "services": {
+      "heading": "Quatre métiers, une seule équipe",
+      "items": [
+        { "id": "new_build", "name": "Construction neuve" },
+        { "id": "structural", "name": "Gros œuvre" },
+        { "id": "renovation", "name": "Réhabilitation et rénovation" },
+        { "id": "energy_retrofit", "name": "Rénovation énergétique" }
+      ]
+    },
+    "projects": {
+      "heading": "Réalisations choisies",
+      "note": "Visuels en attente : panneaux dessinés, jamais de photographies générées.",
+      "items": [
+        { "title": "Résidence de 42 logements", "meta": "Ville-Exemple · 2023 · 3 100 m²" },
+        { "title": "Rénovation énergétique d'une copropriété", "meta": "Ville-Exemple · 2024 · 120 lots" }
+      ]
+    },
+    "contact": {
+      "heading": "Contact",
+      "phone": "+1 555 0102",
+      "email": "contact@orme-construction.example",
+      "web": "orme-construction.example",
+      "hours": "Du lundi au vendredi, 8 h – 18 h"
+    },
+    "location": {
+      "heading": "Siège",
+      "address_lines": ["12 rue de l'Exemple", "00000 Ville-Exemple"],
+      "map_note": "Plan schématique, à l'échelle de la ville, sans lien de carte tant que l'adresse n'est pas confirmée."
+    }
+  },
+  "website": {
+    "hero": {
+      "headline": "Bâtir juste.",
+      "subhead": "Construction neuve, gros œuvre et rénovation : un objectif fixé avec vous, puis tenu."
+    },
+    "legal": {
+      "heading": "Mentions légales",
+      "lines": [
+        "Orme Construction, SAS au capital de 0 €",
+        "RCS 000 000 000 · SIRET 000 000 000 00000 · TVA FR00 000000000",
+        "Siège : 12 rue de l'Exemple, 00000 Ville-Exemple",
+        "Directeur de la publication : Le Président de la société",
+        "Hébergeur : to be supplied"
+      ]
+    }
+  },
+  "film": {
+    "beats": [
+      { "time": "0-8", "vo": "Tout ouvrage commence par un objectif clair.", "title": "Un objectif clair" },
+      { "time": "8-17", "vo": "Fixé avec vous. Dessiné, chiffré, planifié.", "title": "Fixé avec vous" },
+      { "time": "17-27", "vo": "Puis tenu, joint après joint, jusqu'à la réception.", "title": "Tenu, joint après joint" }
+    ],
+    "drop_first": "Dessiné, chiffré, planifié.",
+    "closing": "Orme Construction. Bâtir juste."
+  }
+}

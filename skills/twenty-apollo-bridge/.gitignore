@@ -1,0 +1,9 @@
+# Local working files of the bridge, if you run it from this folder: config with workspace IDs, keys,
+# and run data (personal data). Anchored with "/" so examples/ stays tracked.
+/bridge.config.json
+/.env
+/plan*.json
+/crm-snapshot*.json
+/apollo-search*.json
+/apollo-enriched*.json
+/*.applied.json

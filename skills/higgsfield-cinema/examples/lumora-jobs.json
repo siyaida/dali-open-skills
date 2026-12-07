@@ -1,0 +1,72 @@
+{
+  "_about": "Lumora brand film (fictional). Stage 1 = portrait + establisher, stage 2 = character keyframes, stage 3 = motion. Model ids checked 2026-12-07 in the public OpenAPI spec except the PASTE_ placeholders: copy those from the model page in the Higgsfield console. Prices are yours to fill (USD).",
+  "aspect": "9:16",
+  "out": "keyframes",
+  "pricing_usd": {
+    "higgsfield-ai/soul/standard": {"per_job": null},
+    "kling-video/v2.5-turbo/pro/image-to-video": {"per_second": null}
+  },
+  "jobs": [
+    {
+      "id": "portrait-sami", "stage": 1, "model": "higgsfield-ai/soul/standard",
+      "args": {
+        "prompt": "Subject: an adult man in his early 30s, short dark hair, rectangular dark-rimmed glasses, navy overshirt over a white T-shirt, calm focused expression, neutral three-quarter studio portrait against a soft warm paper-white backdrop. Look: photorealistic, even soft key light, ink-blue shadows with warm ember highlights, 85mm lens, shallow depth of field, no text, no logos, no watermarks.",
+        "aspect_ratio": "9:16", "resolution": "2K"
+      }
+    },
+    {
+      "id": "s01-key", "stage": 1, "model": "higgsfield-ai/soul/standard",
+      "args": {
+        "prompt": "Subject: an empty small design studio at dawn, a wooden desk with an open sketchbook, a pencil and one warm desk lamp, pale blue window light. Look: photorealistic, ink-blue shadows with warm ember highlights, 35mm lens, gentle film grain, no people, no text, no logos, no watermarks. Composition: vertical, wide establishing shot, eye level.",
+        "aspect_ratio": "9:16", "resolution": "2K"
+      }
+    },
+    {
+      "id": "s02-key", "stage": 2, "model": "PASTE_REFERENCE_IMAGE_MODEL",
+      "_note": "A model that takes a reference portrait (character lock). Check its field name in the console: image_urls (list) was observed in 2026-04 on Seedream v4 Edit.",
+      "args": {
+        "prompt": "Subject: an adult man in his early 30s, short dark hair, rectangular dark-rimmed glasses, navy overshirt over a white T-shirt, sketching a small glowing circle in a sketchbook at a wooden desk, three-quarter profile, focused. Look: photorealistic, ink-blue shadows with warm ember highlights, 50mm lens, shallow depth of field, no text, no logos. Composition: vertical, medium close-up.",
+        "image_urls": ["@url:portrait-sami"]
+      }
+    },
+    {
+      "id": "s03-key", "stage": 2, "model": "PASTE_REFERENCE_IMAGE_MODEL",
+      "args": {
+        "prompt": "Subject: an adult man in his early 30s, short dark hair, rectangular dark-rimmed glasses, navy overshirt, seen over his shoulder pinning paper cards to a studio wall, soft shafts of morning light. Look: photorealistic, ink-blue shadows with warm ember highlights, 35mm lens, no readable text on the cards, no logos. Composition: vertical, over-the-shoulder medium shot.",
+        "image_urls": ["@url:portrait-sami"]
+      }
+    },
+    {
+      "id": "s01", "stage": 3, "model": "kling-video/v2.5-turbo/pro/image-to-video", "out": "clips",
+      "args": {
+        "prompt": "Camera: slow dolly in toward the desk lamp. Action: dawn light slowly brightens across the desk; dust drifts in the light; nothing else moves.",
+        "image_url": "@output:s01-key", "duration": 5,
+        "negative_prompt": "text, letters, watermark, people, fast motion"
+      }
+    },
+    {
+      "id": "s02", "stage": 3, "model": "kling-video/v2.5-turbo/pro/image-to-video", "out": "clips",
+      "args": {
+        "prompt": "Camera: gentle arc to the right around him. Action: his pencil finishes the circle and he looks up, a small satisfied breath.",
+        "image_url": "@output:s02-key", "duration": 5,
+        "negative_prompt": "text, letters, watermark, face distortion, extra fingers"
+      }
+    },
+    {
+      "id": "s03", "stage": 3, "model": "kling-video/v2.5-turbo/pro/image-to-video", "out": "clips",
+      "args": {
+        "prompt": "Camera: handheld, subtle, over the shoulder. Action: he pins the last card and steps back; the light shafts shift slowly across the wall.",
+        "image_url": "@output:s03-key", "duration": 5,
+        "negative_prompt": "text, letters, watermark, face distortion"
+      }
+    },
+    {
+      "id": "s05", "stage": 3, "model": "kling-video/v2.5-turbo/pro/image-to-video", "out": "clips",
+      "args": {
+        "prompt": "Camera: static, very slow push in. Action: points of blue light drift inward and gather around the circular mark; the glow behind it breathes once. The mark itself stays perfectly still and sharp.",
+        "image_url": "@file:keyframes/logo-emergence-9x16.jpg", "duration": 5,
+        "negative_prompt": "text, letters, morphing logo, warped shapes, watermark"
+      }
+    }
+  ]
+}

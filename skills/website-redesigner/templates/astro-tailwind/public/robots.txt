@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://orme-construction.example/sitemap-index.xml

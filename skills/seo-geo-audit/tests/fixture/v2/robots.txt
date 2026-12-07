@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://lumora.example/sitemap.xml

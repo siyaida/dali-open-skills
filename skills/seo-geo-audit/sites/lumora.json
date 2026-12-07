@@ -1,0 +1,24 @@
+{
+  "name": "Lumora",
+  "canonical_host": "https://lumora.example",
+  "urls": ["/", "/en", "/about", "/pricing", "/blog"],
+  "sitemap_sample": 0,
+  "max_pages": 8,
+  "min_text": 300,
+  "brand_names": ["Lumora", "لومورا"],
+  "forbidden_hosts": ["staging.lumora.example"],
+  "alt_hosts": null,
+  "ai_policy": {"search": "allow", "user": "allow", "training": "any"},
+  "locale": {
+    "primary_language": "ar",
+    "languages": [
+      {"code": "ar", "prefix": "/", "dir": "rtl"},
+      {"code": "en", "prefix": "/en", "dir": "ltr"}
+    ],
+    "check_accept_language": true
+  },
+  "pricing": {"currency": "USD", "expected": [29, 99], "pages": ["/pricing"]},
+  "backlog_csv": "../examples/lumora-backlog.csv",
+  "ticket_map": {},
+  "skip_checks": []
+}

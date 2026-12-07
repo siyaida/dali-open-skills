@@ -1,0 +1,100 @@
+<!doctype html>
+<!-- Example output: one "About us" page of the Qistas company profile, in English and in Arabic, as the
+     layout system renders it. In a real run build.py fills this from copy.<lang>.json, tokens.json and a
+     company config, then Playwright prints it to PDF (A4 landscape). Open it in a browser, or print it
+     to PDF with background graphics on. Fictional firm. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qistas Law Firm · profile · About us (example spread)</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  /* Roles, not brand values: the company config maps each role to a token. */
+  :root {
+    --dark-bg: #14352B; --dark-ink: #ECE7DD; --accent: #B8934A; --light-bg: #ECE7DD; --light-ink: #14352B;
+    --display-latin: Georgia, "Times New Roman", serif; --body-latin: "Segoe UI", system-ui, sans-serif;
+    --display-arabic: "Noto Naskh Arabic", "Amiri", "Geeza Pro", serif; --body-arabic: "Noto Sans Arabic", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #888; }
+  .sheet { width: 297mm; height: 210mm; margin: 0 auto 8mm; position: relative; overflow: hidden;
+    background: var(--dark-bg); color: var(--dark-ink); page-break-after: always;
+    display: grid; grid-template-rows: 14mm 1fr 12mm; padding-inline: 18mm; }
+  .grid { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 5mm; align-content: center; }
+  header, footer { display: flex; align-items: center; justify-content: space-between; font: 500 8pt var(--body-latin);
+    letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--dark-ink) 70%, transparent); }
+  /* The plate runs from the inline-start edge into the bleed: it mirrors with the direction. */
+  .plate { grid-column: 1 / span 5; height: 150mm; margin-inline-start: -18mm; border-start-end-radius: 0;
+    background: radial-gradient(120% 90% at 30% 20%, #1d4a3c, #0e2a21 70%); position: relative; }
+  .plate svg { position: absolute; inset: 0; margin: auto; width: 62%; height: auto; }
+  .text { grid-column: 7 / span 6; }
+  .eyebrow { font: 600 9pt var(--body-latin); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  h1 { font: 400 34pt/1.08 var(--display-latin); margin: 4mm 0 6mm; }
+  .lead { font: 400 14pt/1.45 var(--display-latin); margin: 0 0 6mm; }
+  .cols { columns: 2; column-gap: 6mm; font: 400 9.5pt/1.55 var(--body-latin); }
+  .cols p { margin: 0 0 3mm; break-inside: avoid; }
+  .facts { display: flex; gap: 10mm; margin-top: 8mm; padding-top: 4mm; border-top: .3mm solid var(--accent); }
+  .facts b { display: block; font: 400 22pt var(--display-latin); color: var(--accent); }
+  .facts span { font: 500 8pt var(--body-latin); letter-spacing: .1em; text-transform: uppercase; }
+
+  /* Arabic: its own scale and line height, real weights instead of italics, NO letter-spacing. */
+  [dir="rtl"] header, [dir="rtl"] footer, [dir="rtl"] .eyebrow, [dir="rtl"] .facts span { letter-spacing: 0; text-transform: none;
+    font-family: var(--body-arabic); font-size: 9pt; }
+  [dir="rtl"] h1 { font: 700 30pt/1.42 var(--display-arabic); }
+  [dir="rtl"] .lead { font: 400 13pt/1.9 var(--body-arabic); }
+  [dir="rtl"] .cols { font: 400 9.5pt/1.9 var(--body-arabic); }
+  [dir="rtl"] .facts b { font-family: var(--body-latin); }   /* Western digits, kept left to right */
+  @media print { body { background: none; } .sheet { margin: 0; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- The mark, inlined as vector from 01-brand/svg (never a raster, never re-typeset). -->
+  <symbol id="mark" viewBox="60 60 380 380">
+    <g fill="none" stroke="#B8934A" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="250" cy="250" r="176" stroke-width="7"/><path d="M250 158 V356" stroke-width="12"/>
+      <path d="M206 368 H294 L280 352 H220 Z" fill="#B8934A" stroke-width="4"/><path d="M132 186 H368" stroke-width="10"/>
+      <path d="M132 186 L100 292 M132 186 L132 292 M132 186 L164 292 M368 186 L336 292 M368 186 L368 292 M368 186 L400 292" stroke-width="3"/>
+      <path d="M92 292 Q132 330 172 292 Z M328 292 Q368 330 408 292 Z" fill="#B8934A" stroke-width="4"/>
+    </g>
+    <path d="M250 112 L268 136 L250 160 L232 136 Z" fill="#ECE7DD" stroke="#B8934A" stroke-width="4"/>
+  </symbol>
+</svg>
+
+<section class="sheet" dir="ltr" lang="en">
+  <header><span>Qistas Law Firm</span><span>About us</span></header>
+  <div class="grid">
+    <div class="plate"><svg viewBox="60 60 380 380" role="img" aria-label="Qistas mark"><use href="#mark"/></svg></div>
+    <div class="text">
+      <div class="eyebrow">About us</div>
+      <h1>Measured counsel.</h1>
+      <p class="lead">Qistas is a commercial law firm that has worked with businesses since 2019.</p>
+      <div class="cols">
+        <p>We advise companies on how they are formed, how they contract and how they settle disputes, and we follow each matter from the first call to the close.</p>
+        <p>We write in language a client can act on, and we agree fees before work starts.</p>
+      </div>
+      <div class="facts"><div><b>2019</b><span>Founded</span></div><div><b>AR · EN</b><span>Working languages</span></div></div>
+    </div>
+  </div>
+  <footer><span>03</span><span>qistas.example</span></footer>
+</section>
+
+<section class="sheet" dir="rtl" lang="ar">
+  <header><span>قسطاس للمحاماة</span><span>من نحن</span></header>
+  <div class="grid">
+    <div class="plate"><svg viewBox="60 60 380 380" role="img" aria-label="شعار قسطاس"><use href="#mark"/></svg></div>
+    <div class="text">
+      <div class="eyebrow">من نحن</div>
+      <h1>مشورة بميزان</h1>
+      <p class="lead">قسطاس مكتب محاماة تجاري يعمل مع الشركات منذ عام <bdi dir="ltr">2019</bdi>.</p>
+      <div class="cols">
+        <p>نقدّم المشورة في تأسيس الشركات وعقودها ونزاعاتها، ونتابع كل ملف من أول اتصال حتى إغلاقه.</p>
+        <p>نكتب بلغة يمكن للعميل أن يعمل بها، ونتفق على الأتعاب قبل بدء العمل.</p>
+      </div>
+      <div class="facts"><div><b dir="ltr">2019</b><span>سنة التأسيس</span></div><div><b>AR · EN</b><span>لغات العمل</span></div></div>
+    </div>
+  </div>
+  <footer><span dir="ltr">03</span><span dir="ltr">qistas.example</span></footer>
+</section>
+</body>
+</html>

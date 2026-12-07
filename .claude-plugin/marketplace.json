@@ -1,0 +1,146 @@
+{
+  "name": "dali-open-skills",
+  "owner": {
+    "name": "Dali Belajouza",
+    "url": "https://github.com/siyaida"
+  },
+  "metadata": {
+    "description": "Production-tested Claude Code skills for brand films, cinematic sites, product engineering and growth ops.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "brand-and-media",
+      "description": "Brand films in Blender, logo-to-brand-pack, AI story films, promo video packs and cinematic shorts.",
+      "version": "2.0.0",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "keywords": [
+        "video",
+        "blender",
+        "branding",
+        "elevenlabs",
+        "seedance",
+        "remotion"
+      ],
+      "skills": [
+        "./skills/blender-brand-film",
+        "./skills/logo-to-brand-pack",
+        "./skills/storyvid-pipeline",
+        "./skills/promo-video-pack",
+        "./skills/higgsfield-cinema"
+      ]
+    },
+    {
+      "name": "web-builds",
+      "description": "Cinematic scroll sites, 3D websites, redesigns, repo rebrands and repo-to-deck.",
+      "version": "2.0.0",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "keywords": [
+        "web",
+        "threejs",
+        "gsap",
+        "redesign",
+        "rebrand",
+        "slides",
+        "pptx"
+      ],
+      "skills": [
+        "./skills/product-to-cinematic-site",
+        "./skills/3d-websites",
+        "./skills/website-redesigner",
+        "./skills/repo-rebrander",
+        "./skills/repo-to-presentation"
+      ],
+      "agents": [
+        "./skills/product-to-cinematic-site/agents/cinematic-copy-master.md",
+        "./skills/product-to-cinematic-site/agents/cinematic-engine.md",
+        "./skills/product-to-cinematic-site/agents/cinematic-films.md",
+        "./skills/product-to-cinematic-site/agents/cinematic-integrator.md",
+        "./skills/product-to-cinematic-site/agents/cinematic-qa.md",
+        "./skills/product-to-cinematic-site/agents/cinematic-stills.md",
+        "./skills/product-to-cinematic-site/agents/cinematic-transcreator.md",
+        "./skills/repo-rebrander/agents/rebrand-verifier.md",
+        "./skills/repo-to-presentation/agents/deck-reviewer.md"
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "description": "PostHog wiring, emergent.sh liberation, open-source productization, AI product audits and issue-driven QA.",
+      "version": "2.0.0",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "keywords": [
+        "posthog",
+        "analytics",
+        "self-hosting",
+        "licensing",
+        "audit",
+        "qa"
+      ],
+      "skills": [
+        "./skills/posthog-integration-studio",
+        "./skills/emergent-liberator",
+        "./skills/oss-to-product",
+        "./skills/ai-solution-auditor",
+        "./skills/issue-qa-runner"
+      ],
+      "agents": [
+        "./skills/posthog-integration-studio/agents/posthog-architect.md",
+        "./skills/posthog-integration-studio/agents/posthog-cookbook-writer.md",
+        "./skills/posthog-integration-studio/agents/posthog-gap-analyst.md",
+        "./skills/posthog-integration-studio/agents/posthog-implementer.md",
+        "./skills/posthog-integration-studio/agents/posthog-mapper.md",
+        "./skills/posthog-integration-studio/agents/posthog-qa.md",
+        "./skills/posthog-integration-studio/agents/posthog-roadmap-writer.md",
+        "./skills/posthog-integration-studio/agents/posthog-scanner.md",
+        "./skills/emergent-liberator/agents/liberator-artifact-builder.md",
+        "./skills/emergent-liberator/agents/liberator-completeness-auditor.md",
+        "./skills/emergent-liberator/agents/liberator-config-normalizer.md",
+        "./skills/emergent-liberator/agents/liberator-dependency-auditor.md",
+        "./skills/emergent-liberator/agents/liberator-dependency-replacer.md",
+        "./skills/emergent-liberator/agents/liberator-env-auditor.md",
+        "./skills/emergent-liberator/agents/liberator-fingerprint-scanner.md",
+        "./skills/emergent-liberator/agents/liberator-finish-worker.md",
+        "./skills/emergent-liberator/agents/liberator-structure-mapper.md",
+        "./skills/emergent-liberator/agents/liberator-stub-builder.md",
+        "./skills/emergent-liberator/agents/liberator-test-runner.md",
+        "./skills/oss-to-product/agents/product-critic.md",
+        "./skills/ai-solution-auditor/agents/ai-auditor.md",
+        "./skills/ai-solution-auditor/agents/backoffice-auditor.md",
+        "./skills/ai-solution-auditor/agents/competitor-analyst.md",
+        "./skills/ai-solution-auditor/agents/ideation-strategist.md",
+        "./skills/ai-solution-auditor/agents/infra-auditor.md",
+        "./skills/ai-solution-auditor/agents/report-writer.md",
+        "./skills/ai-solution-auditor/agents/roadmap-architect.md",
+        "./skills/ai-solution-auditor/agents/website-auditor.md"
+      ]
+    },
+    {
+      "name": "growth-and-ops",
+      "description": "SEO and AI-search audits for any site, Apollo-to-Twenty CRM seeding, and safe VPS project retirement.",
+      "version": "2.0.0",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "keywords": [
+        "seo",
+        "geo",
+        "crm",
+        "twenty",
+        "apollo",
+        "backup",
+        "vps"
+      ],
+      "skills": [
+        "./skills/seo-geo-audit",
+        "./skills/twenty-apollo-bridge",
+        "./skills/vps-retire-project"
+      ]
+    }
+  ]
+}

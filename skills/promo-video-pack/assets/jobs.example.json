@@ -1,0 +1,38 @@
+{
+  "_comment": "Lumora (fictional) hero-cut assets. Paths are relative to this file. Fill pricing from your own price pages.",
+  "pricing": {
+    "video_usd_per_second": null,
+    "music_usd_per_minute": null
+  },
+  "seedance": {
+    "model": "dreamina-seedance-2-5-260628",
+    "resolution": "1080p",
+    "ratio": "16:9"
+  },
+  "jobs": [
+    {
+      "id": "hero-1",
+      "kind": "i2v",
+      "image_url": "https://lumora.example/assets/showcase/product-1.webp",
+      "role": "first_frame",
+      "duration": 5,
+      "out": "public/clips/product-1.mp4",
+      "prompt": "Opening frame is the product exactly as shown. Slow push-in; a soft band of warm light travels across the surface; gentle parallax orbit of ten degrees; settles on a hero frame. IDENTITY LOCK: the product, its shape, colour and any printed marks stay pixel-identical; only light and camera move. No new text, no logos, no people."
+    },
+    {
+      "id": "bg-plate",
+      "kind": "t2v",
+      "duration": 10,
+      "ratio": "16:9",
+      "out": "public/video/bg-plate.mp4",
+      "prompt": "Abstract atmospheric backdrop: slow drifting shafts of signal-blue light through fine haze over a deep ink-black field, faint warm ember particles rising, very slow camera drift. No objects, no text, no people. Seamless, calm, premium."
+    },
+    {
+      "id": "hype-track",
+      "kind": "music",
+      "music_length_ms": 27000,
+      "out": "public/audio/hype-track.mp3",
+      "prompt": "27-second cinematic tech trailer cue. Soft ambient pulse for 3 seconds, arpeggiated synth build, a hard drop at 7 seconds, driving drums and bright synth leads, climax near 20 seconds, clean resolve on a single warm chord by 26 seconds. Instrumental."
+    }
+  ]
+}

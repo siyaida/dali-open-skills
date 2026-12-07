@@ -1,0 +1,309 @@
+{
+  "_note": "Texte français (exemple ; Maison Nadi est une maison fictive). Transcréé depuis copy.en.json avec le glossaire de copy-notes.md. Espaces fines insécables (U+202F) avant ; : ? ! et à l'intérieur des guillemets.",
+  "meta": {
+    "lang": "fr",
+    "dir": "ltr",
+    "site_name": "Maison Nadi",
+    "title": "Maison Nadi · Le parfum se porte aussi à la maison",
+    "description": "Les parfums que Maison Nadi signe pour le linge de maison, imaginés pour les foyers et l'hospitalité du Golfe. Une préfiguration.",
+    "og_title": "Maison Nadi · Le parfum se porte aussi à la maison",
+    "og_description": "Une goutte, et le linge la garde. Les parfums textiles de Maison Nadi, imaginés pour le Golfe."
+  },
+  "nav": {
+    "wordmark": "MAISON NADI",
+    "baseline": "LE PARFUM À LA MAISON",
+    "wordmark_other": "ميزون ندي",
+    "baseline_other": "العطر يسكن البيت",
+    "tag": "Parfums pour le linge",
+    "languages_label": "Langue",
+    "skip": "Aller au contenu",
+    "scroll": "Défiler",
+    "beat_labels": [
+      "La goutte",
+      "La chute",
+      "La fibre",
+      "Les gestes",
+      "La garde-robe",
+      "Le Golfe",
+      "La maison",
+      "Le signe",
+      "L'invitation"
+    ]
+  },
+  "loader": {
+    "label": "Maison Nadi"
+  },
+  "drop": {
+    "eyebrow": "Maison Nadi · Parfums pour le linge",
+    "headline": "Le parfum habite le linge.",
+    "headline_em": "habite",
+    "sub": "Les parfums que Maison Nadi signe pour le linge de maison, imaginés pour les foyers et l'hospitalité du Golfe.",
+    "cue": "Suivre la goutte"
+  },
+  "fall": {
+    "lines": [
+      "Tout commence par une goutte de rosée.",
+      "Elle tombe, et le lin la boit.",
+      "Désormais, l'étoffe porte la maison."
+    ],
+    "caption": "Une goutte, et la pièce se souvient de ceux qui l'habitent."
+  },
+  "fibre": {
+    "eyebrow": "Au cœur de la trame",
+    "headline": "Dans la fibre, pas dessus.",
+    "headline_em": "Dans la fibre",
+    "body": "Maison Nadi conçoit ses parfums pour se lier à la fibre. C'est ainsi, selon la maison, que le parfum demeure après le séchage, plusieurs jours durant.",
+    "claims": [
+      {
+        "label": "Un parfum lié à la fibre",
+        "note": "tel que le décrit Maison Nadi"
+      },
+      {
+        "label": "Plusieurs jours de fraîcheur",
+        "note": "selon les mots de la maison"
+      },
+      {
+        "label": "Testé sur peaux sensibles",
+        "note": "d'après la maison, pour ses parfums de lessive et de tissu"
+      },
+      {
+        "label": "Flacons rechargeables",
+        "note": "l'eau de linge et la brume, selon la maison"
+      },
+      {
+        "label": "Fabriqué en France",
+        "note": "toute la collection Linge, comme l'indique la maison"
+      }
+    ]
+  },
+  "range": {
+    "eyebrow": "La collection Linge de Maison Nadi",
+    "headline": "Trois gestes. Une maison.",
+    "headline_em": "Une maison",
+    "intro": "Un parfum, et trois façons de l'offrir à l'étoffe.",
+    "gestures": [
+      {
+        "number": "01",
+        "name": "Au lavage",
+        "product": "Eau de linge",
+        "size": "500 ml",
+        "body": "Un parfum concentré, versé dans le bac de l'adoucissant. Il agit au dernier rinçage, en machine comme à la main.",
+        "detail": "Un à trois bouchons pour 6 kg de linge, selon la maison."
+      },
+      {
+        "number": "02",
+        "name": "Sur l'étoffe",
+        "product": "Brume de tissu",
+        "size": "200 ml",
+        "body": "Une brume pour tout ce qui ne se lave pas chaque jour : les rideaux, les coussins, une étole avant de sortir.",
+        "detail": "Pour la plupart des tissus ; la maison conseille un essai sur un coin caché."
+      },
+      {
+        "number": "03",
+        "name": "Pour un lavage",
+        "product": "Dose",
+        "size": "25 ml",
+        "body": "Une dose, un lavage. Pour rencontrer un parfum avant de le choisir, ou en glisser un dans sa valise.",
+        "detail": "Une dose pour 6 kg de linge, selon la maison."
+      }
+    ],
+    "companions_title": "Deux compagnons discrets",
+    "companions": [
+      {
+        "product": "Sachets d'armoire",
+        "size": "3 sachets",
+        "body": "Des sachets de coton pour les tiroirs et les armoires : le linge plié garde le même parfum."
+      },
+      {
+        "product": "Coffret",
+        "size": "3 × 25 ml",
+        "body": "Trois doses pour découvrir la collection, dans un écrin fait pour être offert."
+      }
+    ],
+    "photo_credit": "Photographies des produits : emplacements réservés aux photos de la maison"
+  },
+  "wardrobe": {
+    "eyebrow": "La garde-robe olfactive",
+    "headline": "Habillez la maison d'un parfum.",
+    "headline_em": "d'un parfum",
+    "intro": "Douze parfums, suspendus comme des étoffes. Effleurez-en un, et le signe le revêt.",
+    "hint": "Effleurer une étoffe",
+    "scents": [
+      {
+        "id": "musc-clair",
+        "name": "Musc Clair",
+        "mood": "Un silence pâle, tout près de la peau"
+      },
+      {
+        "id": "coton-lave",
+        "name": "Coton Lavé",
+        "mood": "Des draps qui sèchent en plein soleil"
+      },
+      {
+        "id": "the-blanc",
+        "name": "Thé Blanc",
+        "mood": "Un matin calme, la première tasse"
+      },
+      {
+        "id": "fleur-doranger",
+        "name": "Fleur d'Oranger",
+        "mood": "Un patio en fleurs à midi"
+      },
+      {
+        "id": "rose-poudree",
+        "name": "Rose Poudrée",
+        "mood": "De la poudre sur une coiffeuse de marbre"
+      },
+      {
+        "id": "figue-verte",
+        "name": "Figue Verte",
+        "mood": "L'ombre verte d'un mur de jardin"
+      },
+      {
+        "id": "neroli",
+        "name": "Néroli",
+        "mood": "Clair, net, une fenêtre ouverte"
+      },
+      {
+        "id": "santal-doux",
+        "name": "Santal Doux",
+        "mood": "Un bois chaud, un long après-midi"
+      },
+      {
+        "id": "ambre-doux",
+        "name": "Ambre Doux",
+        "mood": "La lumière d'une lampe sur la laine pliée"
+      },
+      {
+        "id": "jasmin-de-nuit",
+        "name": "Jasmin de Nuit",
+        "mood": "Une terrasse quand la chaleur retombe"
+      },
+      {
+        "id": "cedre",
+        "name": "Cèdre",
+        "mood": "Un col amidonné, un couloir frais"
+      },
+      {
+        "id": "oud-fume",
+        "name": "Oud Fumé",
+        "mood": "Un majlis tardif, la dernière braise"
+      }
+    ],
+    "mood_note": "Les évocations sont notre lecture des noms, pas une liste d'ingrédients."
+  },
+  "gulf": {
+    "eyebrow": "Les étoffes de la vie dans le Golfe",
+    "headline": "Ici, chaque étoffe porte déjà un parfum.",
+    "headline_em": "déjà",
+    "intro": "Le bakhour dans les plis d'un vêtement, l'oud dans le majlis : dans le Golfe, une maison se reconnaît à son parfum.",
+    "chapters": [
+      {
+        "id": "thobe",
+        "title": "Le thobe",
+        "body": "Repassé chaque matin, il appelle un parfum aussi net que son pli."
+      },
+      {
+        "id": "abaya",
+        "title": "L'abaya",
+        "body": "Elle bouge, et laisse son parfum dans l'air derrière elle."
+      },
+      {
+        "id": "majlis",
+        "title": "Le majlis",
+        "body": "Là où l'on reçoit, chaque coussin parle pour la famille."
+      },
+      {
+        "id": "guest-bed",
+        "title": "Le lit de l'invité",
+        "body": "L'invité se souvient des draps bien après la chambre."
+      }
+    ]
+  },
+  "house": {
+    "eyebrow": "La proposition",
+    "headline": "Une maison à elle, dans le Golfe.",
+    "headline_em": "dans le Golfe",
+    "intro": "Les parfums de Maison Nadi naissent en France. Voici la maison du Golfe que nous aimerions bâtir pour eux.",
+    "pillars": [
+      {
+        "title": "L'arabe d'abord",
+        "body": "Nommée, écrite et racontée d'abord en arabe, l'anglais et le français à ses côtés. Jamais une traduction après coup."
+      },
+      {
+        "title": "Foyers et boutiques",
+        "body": "Toute la collection à portée des foyers du Golfe : en ligne, et là où l'on choisit ses parfums."
+      },
+      {
+        "title": "Hôtels et blanchisseries",
+        "body": "Une signature pour le linge des hôtels et des résidences : un parfum que l'hôte reconnaîtrait avant la chambre."
+      },
+      {
+        "title": "Un service sur place",
+        "body": "Conseil, stock et service au plus près des clients, dans la langue et aux heures de la région."
+      }
+    ],
+    "note": "Rien n'est signé. Tout est une invitation."
+  },
+  "play": {
+    "eyebrow": "Le signe",
+    "headline": "Un signe à prendre en main.",
+    "headline_em": "en main",
+    "intro": "Une coupole, une coupe et une goutte de rosée. Tournez-le, habillez-le, tissez-le. Laissez tomber la goutte.",
+    "hint_drag": "Glisser pour tourner",
+    "hint_drop": "Toucher la goutte",
+    "materials_label": "Matière",
+    "materials": [
+      "Satin",
+      "Lin",
+      "Fil rose",
+      "Velours"
+    ],
+    "modes_label": "Mode",
+    "modes": [
+      "Signe",
+      "Motif"
+    ],
+    "applied_title": "Sur l'étoffe",
+    "applied": [
+      "Brodé",
+      "Tissé",
+      "Drapé"
+    ]
+  },
+  "close": {
+    "headline": "Que le parfum rentre à la maison.",
+    "headline_em": "à la maison",
+    "body": "Si c'est la Maison Nadi que vous aimeriez voir dans le Golfe, un mot suffit. Nous serions heureux de commencer.",
+    "form": {
+      "name": "Votre nom",
+      "email": "Votre e-mail",
+      "message": "Un mot pour nous",
+      "submit": "Envoyer",
+      "sending": "Envoi…",
+      "success": "Merci. Votre mot nous est parvenu, nous vous répondrons.",
+      "error": "L'envoi n'a pas abouti. Veuillez réessayer."
+    }
+  },
+  "footer": {
+    "concept": "Préfiguration. Maison Nadi est une maison fictive inventée pour cet exemple ; ses produits, ses parfums et ses allégations le sont aussi. Chaque image de cette page est un emplacement réservé, signalé comme tel.",
+    "rights": "Maison Nadi dans le Golfe : une proposition, pas encore une société.",
+    "top": "Retour en haut"
+  },
+  "alt": {
+    "mark": "Le signe de Maison Nadi : une coupole au-dessus d'une coupe, une goutte de rosée entre les deux",
+    "thobe": "Un thobe blanc repassé et un foulard plié sur un valet en bois sombre",
+    "abaya": "L'étoffe noire d'une abaya en mouvement, dans une lumière chaude du soir",
+    "majlis": "Un majlis contemporain, assises basses et coussins tissés, dans la lumière du soir",
+    "guest_bed": "Draps blancs ouverts au crépuscule",
+    "weave": "Vue rapprochée de fils pâles et roses qui se croisent",
+    "mark_embroidered": "Le signe de Maison Nadi brodé au fil rose sur un lin clair",
+    "mark_jacquard": "Le signe de Maison Nadi tissé en motif répété dans un jacquard sombre",
+    "mark_satin": "Le signe de Maison Nadi en sculpture, à demi couvert d'un satin clair",
+    "product_wash": "Eau de linge Maison Nadi, flacon de 500 ml",
+    "product_mist": "Brume de tissu Maison Nadi, flacon de 200 ml",
+    "product_dose": "Dose Maison Nadi, 25 ml",
+    "product_sachet": "Sachets d'armoire Maison Nadi, trois sachets de coton",
+    "product_gift": "Coffret Maison Nadi, trois doses de 25 ml"
+  }
+}

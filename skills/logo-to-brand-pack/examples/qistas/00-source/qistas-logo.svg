@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+  <title id="t">Qistas Law Firm (fictional brand, example input for logo-to-brand-pack)</title>
+  <!-- Invented for this repository. The wordmark is live text in common system fonts on purpose:
+       it shows the brand agent what to do with live text in a supplied vector (outline it with the
+       named font, or flag it). A real client file would usually carry outlines. -->
+  <rect width="1200" height="500" fill="#14352B"/>
+  <g fill="none" stroke="#B8934A" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ring -->
+    <circle cx="250" cy="250" r="176" stroke-width="7"/>
+    <!-- post and base -->
+    <path d="M250 158 V356" stroke-width="12"/>
+    <path d="M206 368 H294 L280 352 H220 Z" fill="#B8934A" stroke-width="4"/>
+    <!-- beam -->
+    <path d="M132 186 H368" stroke-width="10"/>
+    <!-- cords -->
+    <path d="M132 186 L100 292 M132 186 L132 292 M132 186 L164 292" stroke-width="3"/>
+    <path d="M368 186 L336 292 M368 186 L368 292 M368 186 L400 292" stroke-width="3"/>
+    <!-- pans -->
+    <path d="M92 292 Q132 330 172 292 Z" fill="#B8934A" stroke-width="4"/>
+    <path d="M328 292 Q368 330 408 292 Z" fill="#B8934A" stroke-width="4"/>
+  </g>
+  <!-- diamond finial: the focal element -->
+  <path d="M250 112 L268 136 L250 160 L232 136 Z" fill="#ECE7DD" stroke="#B8934A" stroke-width="4"/>
+  <g fill="#B8934A">
+    <text x="858" y="236" text-anchor="end" font-size="124"
+          font-family="'Noto Naskh Arabic','Amiri','Geeza Pro','Traditional Arabic',serif">قسطاس</text>
+    <text x="480" y="334" font-size="76" letter-spacing="22"
+          font-family="Georgia,'Times New Roman',serif">QISTAS</text>
+    <text x="484" y="392" font-size="30" letter-spacing="16" fill="#ECE7DD"
+          font-family="Georgia,'Times New Roman',serif">LAW FIRM</text>
+  </g>
+</svg>

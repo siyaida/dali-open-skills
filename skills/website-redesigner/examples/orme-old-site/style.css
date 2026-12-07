@@ -1,0 +1,9 @@
+/* Deliberately dated: fixed width, tiny grey text, no mobile layout. */
+body { font-family: "Times New Roman", serif; background: #e5e5e5; margin: 0; }
+#page { width: 960px; margin: 0 auto; background: #fff; }
+#top { background: #444; color: #ccc; padding: 10px; }
+#top a { color: #ccc; margin-right: 12px; font-size: 12px; }
+.intro { color: #999; font-size: 13px; padding: 10px; }
+.cols td { vertical-align: top; padding: 8px; font-size: 13px; color: #888; }
+.btn { background: #e8732a; color: #fff; padding: 4px 8px; font-size: 11px; }
+#foot { font-size: 10px; color: #aaa; padding: 10px; }

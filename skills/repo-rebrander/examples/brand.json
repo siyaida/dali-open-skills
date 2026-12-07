@@ -1,0 +1,45 @@
+{
+  "_note": "Brand file for repo-rebrander. Lumora is a fictional brand. Copy, replace every value, keep the keys.",
+  "name": "Lumora",
+  "legal_name": "Lumora Studio",
+  "product_name": "",
+  "tagline": {
+    "en": "Ideas, built in light.",
+    "ar": "أفكار تُبنى من الضوء"
+  },
+  "website": "https://lumora.example",
+  "support_email": "hello@lumora.example",
+  "languages": ["en", "ar"],
+  "theme": "light",
+  "colors": {
+    "background": "#F6F4EF",
+    "text": "#11141B",
+    "primary": "#5B8CFF",
+    "accent": "#F2B84B"
+  },
+  "color_names": {
+    "background": "paper",
+    "text": "ink",
+    "primary": "signal blue",
+    "accent": "ember"
+  },
+  "fonts": {
+    "latin": "Inter",
+    "arabic": "IBM Plex Sans Arabic",
+    "mono": "JetBrains Mono"
+  },
+  "logo": {
+    "svg": "lumora-logo.svg",
+    "alt": "Lumora"
+  },
+  "repo": {
+    "github_owner": "lumora-studio",
+    "name_pattern": "lumora-{purpose}",
+    "name_pattern_note": "Describe what the app does (lumora-whiteboard), never reuse the original's name or mark.",
+    "visibility": "private"
+  },
+  "git": {
+    "user_name": "Lumora Engineering",
+    "user_email": "dev@lumora.example"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Fieldnote engine",
+    "template": "onboarding",
+    "audience": "New engineers, week one",
+    "generated": "2026-12-07",
+    "source": "fieldnote (fictional repository)",
+    "repo_url": "https://git.fieldnote.example/platform/fieldnote"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Fieldnote engine",
+      "subtitle": "Answer every tender like your best one.",
+      "meta": "Onboarding · Platform team · 2026-12-07",
+      "notes": "Source: README title and tagline."
+    },
+    {
+      "type": "bullets",
+      "title": "Why this exists",
+      "bullets": [
+        "Bid teams answer the same 300 questions in every tender (RFP)",
+        "Past answers live in old documents nobody can search",
+        "Fieldnote drafts each answer from the best past ones, with sources",
+        {"text": "A human approves every answer before it leaves", "level": 1}
+      ],
+      "notes": "Source: README intro, product brief in docs/."
+    },
+    {
+      "type": "diagram",
+      "title": "How a tender flows through the system",
+      "nodes": ["Upload", "Parse", "Retrieve", "Draft", "Review"],
+      "caption": "apps/web -> services/parser -> services/retrieval -> services/drafting -> apps/web",
+      "notes": "Confirmed with the platform lead. Retrieval and drafting scale independently."
+    },
+    {
+      "type": "table",
+      "title": "Tech stack",
+      "columns": ["Layer", "Detail"],
+      "rows": [
+        ["Web app", "TypeScript, Next.js"],
+        ["Services", "Python 3.12, FastAPI"],
+        ["Search", "PostgreSQL with pgvector"],
+        ["Tests", "412 test files (pytest, Playwright)"],
+        ["CI", "lint, unit, e2e, deploy-staging"]
+      ],
+      "notes": "Source: manifests and CI workflows."
+    },
+    {
+      "type": "code",
+      "title": "Run it locally",
+      "language": "bash",
+      "code": "git clone https://git.fieldnote.example/platform/fieldnote\ncd fieldnote\ncp .env.example .env        # fill LLM_API_KEY\ndocker compose up -d db\nmake dev                    # web on :3000, services on :8000\nmake test",
+      "notes": "Source: README Getting started."
+    },
+    {
+      "type": "stats",
+      "title": "By the numbers",
+      "stats": [
+        {"value": "4,812", "label": "commits"},
+        {"value": "23", "label": "contributors"},
+        {"value": "412", "label": "test files"},
+        {"value": "v3.4.0", "label": "latest release tag"}
+      ],
+      "notes": "Source: git history. Not customer metrics."
+    },
+    {
+      "type": "bullets",
+      "title": "لماذا نبني Fieldnote",
+      "bullets": [
+        "فرق العطاءات تجيب على الأسئلة نفسها في كل مناقصة",
+        "يقترح Fieldnote إجابة من أفضل الإجابات السابقة مع ذكر المصادر",
+        "لا تخرج أي إجابة قبل موافقة شخص من الفريق"
+      ],
+      "notes": "Arabic slide: right-aligned, rtl paragraphs, no letter-spacing."
+    },
+    {
+      "type": "closing",
+      "title": "Welcome aboard",
+      "subtitle": "Questions: the platform team · docs/ONBOARDING.md",
+      "meta": "app.fieldnote.example"
+    }
+  ]
+}

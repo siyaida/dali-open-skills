@@ -1,0 +1,15 @@
+{
+  "_note": "Fictional Twenty CRM snapshot (as written by `bridge.py crm-snapshot`, trimmed).",
+  "takenAt": "2026-12-07T09:00:00+00:00",
+  "companies": [
+    { "id": "00000000-0000-0000-0000-00000000c001", "name": "Brightdent Clinics",
+      "domainName": { "primaryLinkUrl": "https://brightdent.example" } },
+    { "id": "00000000-0000-0000-0000-00000000c002", "name": "Helio Systems",
+      "domainName": { "primaryLinkUrl": "https://helio.example" } }
+  ],
+  "people": [
+    { "id": "00000000-0000-0000-0000-00000000a001", "name": { "firstName": "Mara", "lastName": "Steiner" },
+      "emails": { "primaryEmail": "mara.steiner@kornfeld.example", "additionalEmails": [] },
+      "jobTitle": "", "linkedinLink": { "primaryLinkUrl": "" }, "companyId": null }
+  ]
+}

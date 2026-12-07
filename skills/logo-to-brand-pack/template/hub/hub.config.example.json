@@ -1,0 +1,60 @@
+{
+  "_help": "Copy to hub.config.json in 09-hub/ and fill in. Paths under client.* are relative to the pack root; studio.logo is relative to 09-hub/. Every text can be one string or one per language. Interface text is built in for en, fr and ar; for another language add it under \"strings\" (see build.py, table S). The access codes never go in this file: set HUB_VIEW_CODE and HUB_DOWNLOAD_CODE in the environment or in 09-hub/.env.",
+
+  "slug": "qistas",
+  "languages": ["ar", "en"],
+  "rtl": ["ar"],
+  "default_language": "ar",
+  "data_mode": "researched",
+
+  "client": {
+    "name": { "ar": "قسطاس للمحاماة", "en": "Qistas Law Firm" },
+    "logo_on_dark": "01-brand/png/logo-full-brass-4096.png",
+    "logo_mono": "01-brand/png/logo-full-black-4096.png",
+    "favicon": "01-brand/favicon/favicon-512.png",
+    "_note": "Raster logos only: /_gate/ is public and the vector logo is a hand-over file."
+  },
+
+  "studio": {
+    "name": "Lumora",
+    "logo": "assets/studio-logo.svg"
+  },
+
+  "edition": { "ar": "الإصدار الأول، ديسمبر 2026", "en": "First edition, December 2026" },
+
+  "colors": {
+    "stage": "#14352B",
+    "stage_2": "#1C4436",
+    "stage_ink": "#ECE7DD",
+    "stage_muted": "#B9C2B6",
+    "metal": ["#D9BC7E", "#B8934A", "#8A6B2E"],
+    "on_metal": "#14110A",
+    "swatches": [["#14352B", "Deep green"], ["#B8934A", "Brass"], ["#ECE7DD", "Stone"]]
+  },
+
+  "fonts": {
+    "css": "01-brand/fonts/fonts.css",
+    "display": "\"IBM Plex Sans Arabic\", \"Inter\"",
+    "body": "\"IBM Plex Sans Arabic\", \"Inter\""
+  },
+
+  "contact": {
+    "person": { "ar": "مديرة المشروع لدى Lumora", "en": "the Lumora project lead" },
+    "phone": "+1 555 0100",
+    "whatsapp": "+1 555 0100",
+    "email": "hello@lumora.example"
+  },
+
+  "confirm": [
+    { "title": { "ar": "ملف الشعار الأصلي", "en": "The original logo artwork" },
+      "body": { "ar": "أُعيد بناء الشعار من صورة. أرسلوا ملف المصمّم المتجه لنستبدله.", "en": "The logo was rebuilt from an image. Send the designer's vector file and we swap it in." } },
+    { "title": { "ar": "شاهدوا واسمعوا", "en": "Watch and listen" },
+      "body": { "ar": "لم يراجع أحد الفيلم والشعار المتحرك بالأذن بعد: نطق الاسم، الموسيقى، والإيقاع.", "en": "Nobody has reviewed the film and the bumper by ear yet: the name as spoken, the music, the pacing." } },
+    { "title": { "ar": "العبارة والرؤية والرسالة", "en": "Tagline, vision and mission" },
+      "body": { "ar": "من صياغتنا. اعتمدوها أو استبدلوها.", "en": "Our drafting. Approve or replace." } }
+  ],
+
+  "gate": { "iterations": 20000 },
+
+  "strings": {}
+}

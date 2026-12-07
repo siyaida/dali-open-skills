@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -10 640 264" width="640" height="264">
+  <title>Lumora mark (fictional brand, for the examples only)</title>
+  <!-- One path = one sculpted piece. id = piece name, data-group = material group,
+       data-finish = lacquer | metal | satin. Geometry only: straight lines and circular arcs. -->
+  <path id="arch" data-group="accent" data-finish="lacquer" fill="#5B8CFF"
+        d="M196 114 A100 100 0 0 1 396 114 H368 A72 72 0 0 0 224 114 Z"/>
+  <path id="spark" data-group="warm" data-finish="metal" fill="#F2B84B"
+        d="M296 52 L304.49 73.51 L326 82 L304.49 90.49 L296 112 L287.51 90.49 L266 82 L287.51 73.51 Z"/>
+  <path id="L" data-group="ink" data-finish="lacquer" fill="#11141B"
+        d="M0 130 H20 V210 H62 V230 H0 Z"/>
+  <path id="U" data-group="ink" data-finish="lacquer" fill="#11141B"
+        d="M80 130 H100 V190 A20 20 0 0 0 140 190 V130 H160 V190 A40 40 0 0 1 80 190 Z"/>
+  <path id="M" data-group="ink" data-finish="lacquer" fill="#11141B"
+        d="M178 230 V130 H200 L228 186 L256 130 H278 V230 H258 V170 L236 214 H220 L198 170 V230 Z"/>
+  <path id="O" data-group="ink" data-finish="lacquer" fill="#11141B" fill-rule="evenodd"
+        d="M296 180 A50 50 0 1 0 396 180 A50 50 0 1 0 296 180 Z M316 180 A30 30 0 1 1 376 180 A30 30 0 1 1 316 180 Z"/>
+  <path id="R" data-group="ink" data-finish="lacquer" fill="#11141B" fill-rule="evenodd"
+        d="M414 230 V130 H460 A30 30 0 0 1 460 190 L490 230 H466 L436 190 H434 V230 Z M434 150 H460 A10 10 0 0 1 460 170 H434 Z"/>
+  <path id="A" data-group="ink" data-finish="lacquer" fill="#11141B" fill-rule="evenodd"
+        d="M508 230 L542 130 H558 L592 230 H571 L563 206 H537 L529 230 Z M543.3 188 H556.7 L550 168.2 Z"/>
+</svg>

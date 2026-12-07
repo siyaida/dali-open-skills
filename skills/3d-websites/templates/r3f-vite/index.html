@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumora: Ideas, built in light.</title>
+    <meta name="description" content="Lumora is a small independent AI product studio. We design, build and ship AI products." />
+    <meta name="theme-color" content="#11141B" />
+    <link rel="icon" href="/lumora-mark.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Lumora home">
+        <img src="/lumora-mark.svg" alt="" width="32" height="32" />
+        <span>Lumora</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Plain HTML copy. React only renders the 3D island inside #scene-root,
+           so the page reads with JavaScript, WebGL or both switched off. -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div id="scene-root" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">AI product studio</p>
+          <h1 id="hero-title">Ideas, built in light.</h1>
+          <p class="lede">
+            Lumora designs, builds and ships AI products with small teams that move fast and explain their work.
+          </p>
+          <p class="cta-row">
+            <a class="button" href="#contact">Start a project</a>
+            <a class="button button--ghost" href="#work">See the work</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="work" class="panel">
+        <h2>Work</h2>
+        <p>Scroll through this section: the prism turns and warms from signal blue to ember as you go.</p>
+      </section>
+
+      <section id="studio" class="panel">
+        <h2>Studio</h2>
+        <p>Every 3D element on this page is decorative. Turn on "reduce motion" in your OS settings and it holds still.</p>
+      </section>
+
+      <section id="contact" class="panel">
+        <h2>Contact</h2>
+        <p><a href="mailto:hello@lumora.example">hello@lumora.example</a> · <a href="tel:+15550100">+1 555 0100</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© Lumora. A fictional studio used for examples.</p>
+      <p class="debug-hint">Add <code>?debug</code> to the URL to see draw calls and triangles.</p>
+    </footer>
+
+    <output id="debug" class="debug" hidden></output>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "_note": "Trimmed example. Same key paths as copy.fr.json and copy.ar.json. Dummy data: see 00-source/dummy-facts.json and facts-map.json.",
+  "brand": {
+    "name": "Orme Construction",
+    "tagline": "Built right.",
+    "promise": "A clear target, set with you, held joint by joint.",
+    "to_confirm": [
+      { "key": "brand.tagline", "basis": "drafted by the copy agent" },
+      { "key": "brand.promise", "basis": "drafted by the copy agent" }
+    ]
+  },
+  "profile": {
+    "about": {
+      "heading": "About us",
+      "lead": "Since 2009, Orme Construction has built, structured and renovated with 58 people and seven site teams.",
+      "facts": [
+        { "label": "Founded", "value": "2009" },
+        { "label": "Projects delivered", "value": "140" },
+        { "label": "Floor area built", "value": "185,000 m²" }
+      ]
+    },
+    "services": {
+      "heading": "Four trades, one team",
+      "items": [
+        { "id": "new_build", "name": "New build" },
+        { "id": "structural", "name": "Structural works" },
+        { "id": "renovation", "name": "Refurbishment and renovation" },
+        { "id": "energy_retrofit", "name": "Energy retrofit" }
+      ]
+    },
+    "projects": {
+      "heading": "Selected projects",
+      "note": "Pictures to come: drawn panels, never generated photographs.",
+      "items": [
+        { "title": "A 42-home residence", "meta": "Ville-Exemple · 2023 · 3,100 m²" },
+        { "title": "Energy retrofit of a co-owned building", "meta": "Ville-Exemple · 2024 · 120 units" }
+      ]
+    },
+    "contact": {
+      "heading": "Contact",
+      "phone": "+1 555 0102",
+      "email": "contact@orme-construction.example",
+      "web": "orme-construction.example",
+      "hours": "Monday to Friday, 8 am – 6 pm"
+    },
+    "location": {
+      "heading": "Head office",
+      "address_lines": ["12 rue de l'Exemple", "00000 Ville-Exemple"],
+      "map_note": "Schematic map at city level, with no map link until the address is confirmed."
+    }
+  },
+  "website": {
+    "hero": {
+      "headline": "Built right.",
+      "subhead": "New build, structural works and renovation: a target set with you, then held."
+    },
+    "legal": {
+      "heading": "Legal notice",
+      "lines": [
+        "Orme Construction, SAS with a share capital of EUR 0",
+        "RCS 000 000 000 · SIRET 000 000 000 00000 · VAT FR00 000000000",
+        "Registered office: 12 rue de l'Exemple, 00000 Ville-Exemple",
+        "Publication director: Le Président de la société",
+        "Host: to be supplied"
+      ]
+    }
+  },
+  "film": {
+    "beats": [
+      { "time": "0-8", "vo": "Every building starts with a clear target.", "title": "A clear target" },
+      { "time": "8-17", "vo": "Set with you. Drawn, costed, scheduled.", "title": "Set with you" },
+      { "time": "17-27", "vo": "Then held, joint by joint, until handover.", "title": "Held, joint by joint" }
+    ],
+    "drop_first": "Drawn, costed, scheduled.",
+    "closing": "Orme Construction. Built right."
+  }
+}

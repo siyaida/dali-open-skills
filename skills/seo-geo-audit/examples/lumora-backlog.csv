@@ -1,0 +1,10 @@
+id,title,priority,phase,depends_on,status,checks,target_url
+LUM-001,Decide the main domain and the primary language,P0,Week 1 · Decisions,,done,,
+LUM-003,Arabic at / and English twins at /en with hreflang and x-default,P0,Week 1 · Plumbing,LUM-001,,page.hreflang;hreflang.*;locale.*,
+LUM-004,Let AI search and AI assistant crawlers in,P0,Week 1 · Plumbing,,,ai.robots.*;ai.fetch.*;robots.*,
+LUM-007,One price everywhere,P0,Week 1 · Plumbing,,,price.*,
+LUM-009,Remove links to the staging host,P0,Week 1 · Plumbing,,,leak.*,
+LUM-002,Titles and meta descriptions on every template,P1,Weeks 2-4 · Head,LUM-001,,page.title;page.description;page.h1;page.og,
+LUM-005,Organization JSON-LD with logo and sameAs,P1,Weeks 2-4 · Entity,LUM-001,,entity.*;page.jsonld,
+LUM-006,Publish /llms.txt,P1,Weeks 2-4 · Entity,LUM-005,,llms.*,
+LUM-008,Build the blog,P2,Weeks 4-8 · Pages,LUM-002,,,/blog

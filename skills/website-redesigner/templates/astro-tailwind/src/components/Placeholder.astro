@@ -1,0 +1,25 @@
+---
+// Stand-in for an image whose rights are not confirmed (rights=UNKNOWN in assets.csv).
+// It keeps the layout honest and is easy to find: every instance carries data-placeholder,
+// and predeploy-check.mjs counts them. Swap for a licensed image before launch.
+interface Props {
+  label: string        // what the real image should show (also the accessible name)
+  ratio?: string       // CSS aspect-ratio, e.g. "4 / 3"
+  source?: string      // the original image URL, for the swap list
+  class?: string
+}
+const { label, ratio = '4 / 3', source, class: className = '' } = Astro.props
+const hatch = 'repeating-linear-gradient(45deg, rgb(35 38 43 / 0.07) 0 3px, transparent 3px 9px)'
+---
+<div
+  class={`relative overflow-hidden rounded-lg bg-concrete ${className}`}
+  style={`aspect-ratio: ${ratio}; background-image: ${hatch}`}
+  role="img"
+  aria-label={label}
+  data-placeholder
+  data-source={source}
+>
+  <span class="absolute bottom-3 left-3 rounded bg-graphite px-2 py-1 text-xs font-medium text-paper" aria-hidden="true">
+    Photo to come: {label}
+  </span>
+</div>

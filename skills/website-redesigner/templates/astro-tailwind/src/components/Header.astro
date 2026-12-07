@@ -1,0 +1,62 @@
+---
+import { site } from '../data/site.js'
+const current = Astro.url.pathname
+---
+<header class="sticky top-0 z-40 border-b border-graphite/10 bg-paper/95 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:flex-nowrap sm:px-6">
+    <a href="/" class="flex items-center gap-2 font-bold tracking-tight" aria-label={`${site.name}, home`}>
+      <img src="/favicon.svg" alt="" width="36" height="36" />
+      <span>{site.name}</span>
+    </a>
+
+    <button
+      type="button"
+      class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-graphite/20 px-3 sm:hidden"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+      data-menu-button
+    >
+      Menu
+    </button>
+
+    <nav id="primary-nav" aria-label="Primary" class="hidden w-full sm:block sm:w-auto" data-menu>
+      <ul class="flex flex-col gap-1 py-2 sm:flex-row sm:items-center sm:gap-6 sm:py-0">
+        {site.nav.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class="block min-h-11 py-2 font-medium hover:underline aria-[current=page]:text-safety-ink aria-[current=page]:underline"
+              aria-current={current.startsWith(item.href) ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href={`tel:${site.phone.replace(/\s/g, '')}`} class="mt-2 inline-flex min-h-11 items-center rounded-md bg-safety px-4 font-semibold text-graphite hover:bg-safety/90 sm:mt-0">
+            Call {site.phone}
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Small-screen menu: a disclosure button. Works without JS too (the links are in the
+  // page footer as well), and stays accessible: aria-expanded mirrors the state.
+  const button = document.querySelector('[data-menu-button]')
+  const menu = document.querySelector('[data-menu]')
+  const setOpen = (open) => {
+    button?.setAttribute('aria-expanded', String(open))
+    menu?.classList.toggle('hidden', !open)
+  }
+  button?.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'))
+  // Escape closes the menu and returns focus to the button.
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && button?.getAttribute('aria-expanded') === 'true') {
+      setOpen(false)
+      button.focus()
+    }
+  })
+</script>

@@ -1,0 +1,65 @@
+# docker-compose.yml for a liberated Emergent app: mongo, backend, frontend, caddy.
+# Server:     docker compose up -d --build              (reads .env, never committed)
+# Local test: cp .env.example .env    (dummy values only)
+#             DOMAIN=:80 HTTP_PORT=8080 HTTPS_PORT=8443 docker compose up -d --build
+#             curl http://localhost:8080/api/health ; docker compose down
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+services:
+  mongo:
+    image: mongo:8.0
+    restart: unless-stopped
+    volumes: [mongo_data:/data/db]
+    # No ports: Docker-published ports bypass ufw. Reach it with `docker compose exec mongo mongosh`.
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    logging: *logging
+
+  backend:
+    build: { context: ./backend }
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+      DB_NAME: ${DB_NAME:?set DB_NAME in .env}
+      UPLOAD_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on:
+      mongo: { condition: service_healthy }
+    logging: *logging
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        REACT_APP_BACKEND_URL: ""   # same origin through Caddy
+    restart: unless-stopped
+    logging: *logging
+
+  caddy:
+    image: caddy:2.11-alpine
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN in .env}
+      CADDY_EMAIL: ${CADDY_EMAIL:?set CADDY_EMAIL in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [backend, frontend]
+    logging: *logging
+
+volumes:
+  mongo_data:
+  uploads:
+  caddy_data:
+  caddy_config:

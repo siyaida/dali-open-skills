@@ -1,0 +1,57 @@
+{
+  "_note": "Vendor brand file. Lumora is a fictional brand. Copy this file, replace every value, keep the keys.",
+  "vendor": {
+    "name": "Lumora",
+    "legal_name": "Lumora Studio",
+    "website": "https://lumora.example",
+    "domain": "lumora.example",
+    "support_email": "hello@lumora.example",
+    "phone": "+1 555 0100",
+    "git": {
+      "user_name": "Lumora Engineering",
+      "user_email": "dev@lumora.example",
+      "github_owner": "lumora-studio"
+    }
+  },
+  "product": {
+    "name": "Lumora Mail Pilot",
+    "short_name": "Mail Pilot",
+    "slug": "lumora-mail-pilot",
+    "one_liner": {
+      "en": "An executive-mailbox autopilot that drafts, files and briefs, running in your own cloud.",
+      "ar": "مساعد ذكي لصندوق بريد التنفيذيين يصيغ الردود ويرتب الرسائل ويلخصها، ويعمل داخل سحابتك."
+    },
+    "prepared_for": ""
+  },
+  "tagline": {
+    "en": "Ideas, built in light.",
+    "ar": "أفكار تُبنى من الضوء"
+  },
+  "languages": ["en", "ar"],
+  "theme": "light",
+  "colors": {
+    "background": "#F6F4EF",
+    "text": "#11141B",
+    "primary": "#5B8CFF",
+    "accent": "#F2B84B"
+  },
+  "color_names": {
+    "background": "paper",
+    "text": "ink",
+    "primary": "signal blue",
+    "accent": "ember"
+  },
+  "fonts": {
+    "latin": "Inter",
+    "arabic": "IBM Plex Sans Arabic",
+    "mono": "JetBrains Mono"
+  },
+  "logo": {
+    "svg": "lumora-logo.svg",
+    "alt": "Lumora"
+  },
+  "pricing": {
+    "currency": "USD",
+    "wording": "Indicative pricing, subject to scoping."
+  }
+}

@@ -1,0 +1,29 @@
+# PostHog reverse proxy for Caddy 2 (EU Cloud shown; for US use us-assets / us.i hosts).
+# handle_path strips the matched prefix; the rewrite puts /static or /array back.
+
+app.fieldnote.example {
+	handle_path /ingest/static/* {
+		rewrite * /static{path}
+		reverse_proxy https://eu-assets.i.posthog.com {
+			header_up Host {upstream_hostport}
+			header_up -Cookie
+		}
+	}
+
+	handle_path /ingest/array/* {
+		rewrite * /array{path}
+		reverse_proxy https://eu-assets.i.posthog.com {
+			header_up Host {upstream_hostport}
+			header_up -Cookie
+		}
+	}
+
+	handle_path /ingest/* {
+		reverse_proxy https://eu.i.posthog.com {
+			header_up Host {upstream_hostport}
+			header_up -Cookie
+		}
+	}
+
+	# ... the rest of the site (API, static frontend) ...
+}

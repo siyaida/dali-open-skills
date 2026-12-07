@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# dependencies and builds
+node_modules/
+dist/
+.next/
+.astro/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# media renders and caches (examples ship only small, intentional assets)
+*.blend1
+renders/
+out/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,53 @@
+{
+  "_help": "The Orme hub config. Copy template/hub/ into 09-hub/ beside this file to build it. The codes are not here: set HUB_VIEW_CODE and HUB_DOWNLOAD_CODE.",
+
+  "slug": "orme",
+  "languages": ["fr", "en", "ar"],
+  "rtl": ["ar"],
+  "default_language": "fr",
+  "data_mode": "dummy",
+
+  "client": {
+    "name": { "fr": "Orme Construction", "en": "Orme Construction", "ar": "أورم للإنشاءات" },
+    "logo_on_dark": "01-brand/png/logo-full-on-dark-4096.png",
+    "logo_mono": "01-brand/png/logo-full-black-4096.png",
+    "favicon": "01-brand/favicon/favicon-512.png"
+  },
+
+  "studio": { "name": "Lumora", "logo": "assets/studio-logo.svg" },
+
+  "edition": { "fr": "Première édition, décembre 2026", "en": "First edition, December 2026", "ar": "الإصدار الأول، ديسمبر 2026" },
+
+  "colors": {
+    "stage": "#23262B",
+    "stage_2": "#2E3238",
+    "stage_ink": "#D9D6D0",
+    "stage_muted": "#A7A39B",
+    "metal": ["#F29A5C", "#E8732A", "#B9541A"],
+    "on_metal": "#1A1206",
+    "swatches": [["#23262B", "Graphite"], ["#E8732A", "Safety orange"], ["#D9D6D0", "Concrete"]]
+  },
+
+  "fonts": { "css": "01-brand/fonts/fonts.css", "display": "\"Archivo\", \"IBM Plex Sans Arabic\"", "body": "\"Inter\", \"IBM Plex Sans Arabic\"" },
+
+  "contact": {
+    "person": { "fr": "la cheffe de projet Lumora", "en": "the Lumora project lead", "ar": "مديرة المشروع لدى Lumora" },
+    "phone": "+1 555 0100",
+    "email": "hello@lumora.example"
+  },
+
+  "confirm": [
+    { "title": { "fr": "Vos vraies données", "en": "Your real data", "ar": "بياناتكم الحقيقية" },
+      "body": { "fr": "Chiffres, adresse, identifiants légaux, projets : tout est provisoire. Envoyez le fichier de données réel ; nous régénérons la plaquette et le site.",
+                "en": "Figures, address, legal identifiers, projects: all placeholder. Send the real data file and we rebuild the profile and the site.",
+                "ar": "الأرقام والعنوان والمعرّفات القانونية والمشاريع كلها مؤقتة. أرسلوا ملف البيانات الحقيقي فنعيد بناء الملف التعريفي والموقع." } },
+    { "title": { "fr": "Quatre métiers ou trois ?", "en": "Four trades or three?", "ar": "أربعة تخصصات أم ثلاثة؟" },
+      "body": { "fr": "La rénovation énergétique est-elle proposée ? Sinon, nous la retirons partout d'un seul réglage.",
+                "en": "Is energy retrofit offered? If not, one setting removes it everywhere.",
+                "ar": "هل تقدّمون التجديد الطاقي؟ إن لم يكن، نحذفه من كل مكان بإعداد واحد." } },
+    { "title": { "fr": "Regarder et écouter", "en": "Watch and listen", "ar": "شاهدوا واسمعوا" },
+      "body": { "fr": "Personne n'a encore écouté les films : prononciation du nom, musique, rythme.",
+                "en": "Nobody has listened to the films yet: the name as spoken, the music, the pacing.",
+                "ar": "لم يستمع أحد إلى الأفلام بعد: نطق الاسم، الموسيقى، والإيقاع." } }
+  ]
+}

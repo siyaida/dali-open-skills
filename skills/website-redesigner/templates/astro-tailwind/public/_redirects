@@ -1,0 +1,7 @@
+# Old URL                      New URL            Status
+# Generated with scripts/seo-diff.mjs, then reviewed by hand. Keep 301s for at least a year.
+/services.html                  /services/         301
+/realisations.html              /projects/         301
+/about-us.html                  /                  301
+/contact.html                   /contact/          301
+/news/2019-new-depot.html       /projects/         301

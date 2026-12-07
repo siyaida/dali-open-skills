@@ -1,0 +1,44 @@
+/* 404.html — the thread ends here. Same fonts and tokens as the page, nothing else. */
+@import './fonts.css';
+:root{--night:#140E0B;--oud:#4A3426;--rose:#C9918A;--rose-soft:#E6BDB5;--ivory:#F4ECDF;--musk:#A9968C;--pad:clamp(1.25rem,4.4vw,4.75rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--night)}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:1fr auto;color:var(--ivory);font-family:'Readex Pro',system-ui,'Segoe UI',sans-serif;font-weight:300;
+  -webkit-font-smoothing:antialiased;background:radial-gradient(48% 52% at 50% 34%,rgba(74,52,38,.9) 0%,rgba(20,14,11,0) 100%),var(--night)}
+h1,p{margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:1.5px solid var(--rose);outline-offset:4px;border-radius:2px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.nf__main{display:grid;justify-items:center;align-content:center;gap:2.2rem;padding:clamp(3rem,10vh,6rem) var(--pad) 2rem;text-align:center}
+.nf__brand{display:block}
+.nf__mark{display:block;height:clamp(8rem,24vh,12rem);width:auto;overflow:visible}
+/* the arcs have parted and the drop has fallen: the mark is not complete here */
+.nf__u{fill:var(--ivory);transform:translate(-92px,-64px) rotate(-6deg);transform-origin:503px 358px}
+.nf__l{fill:var(--ivory);transform:translate(92px,64px) rotate(-6deg);transform-origin:496px 635px}
+.nf__d{fill:var(--rose);transform:translate(0,600px);transform-origin:490px 499px;filter:drop-shadow(0 0 12px rgba(201,145,138,.5))}
+.nf__mark{margin-block-end:calc(clamp(8rem,24vh,12rem)*.3)}
+@media (prefers-reduced-motion:no-preference){
+  .nf__u,.nf__l{animation:nf-part 2.2s .2s cubic-bezier(.22,.8,.2,1) both}
+  .nf__d{animation:nf-fall 1.3s .9s cubic-bezier(.55,0,.8,.4) both}
+}
+@keyframes nf-part{from{transform:none}}
+@keyframes nf-fall{from{transform:none}}
+.nf__code{font-family:'Readex Pro',sans-serif;font-size:.7rem;letter-spacing:.5em;margin-inline-end:-.5em;color:var(--rose);font-weight:400}
+.nf__lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,4vw,4rem);width:min(100%,64rem);margin-block-start:.6rem}
+.nf__lang{display:grid;gap:.7rem;justify-items:center;align-content:start;padding-block-start:1.3rem;border-block-start:1px solid rgba(244,236,223,.14)}
+.nf__line{font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.1;letter-spacing:-.02em;font-variation-settings:'opsz' 144}
+.nf__lang[lang="ar"] .nf__line{font-family:'Readex Pro',sans-serif;letter-spacing:0;line-height:1.45;font-size:clamp(1.5rem,2.3vw,2.1rem);font-variation-settings:normal}
+.nf__sub{font-size:.95rem;color:#BDB0A2;line-height:1.6}
+.nf__lang[lang="ar"] .nf__sub{font-family:'IBM Plex Sans Arabic','Readex Pro',sans-serif;font-weight:400;font-size:1.02rem;line-height:1.8}
+.nf__link{display:inline-flex;align-items:center;gap:.8rem;margin-block-start:.4rem;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--rose-soft);padding-block:.5rem}
+.nf__lang[lang="ar"] .nf__link{letter-spacing:0;text-transform:none;font-size:.95rem}
+.nf__link i{display:block;width:2rem;height:1px;background:var(--rose);transform-origin:left center;transition:transform .5s cubic-bezier(.22,.8,.2,1)}
+.nf__lang[dir="rtl"] .nf__link i{transform-origin:right center}
+.nf__link:hover i,.nf__link:focus-visible i{transform:scaleX(1.6)}
+.nf__foot{display:flex;justify-content:center;align-items:center;gap:1rem;padding:1.6rem var(--pad) 2rem;font-size:.66rem;letter-spacing:.32em;color:var(--musk);font-weight:400}
+.nf__foot span[lang="ar"]{letter-spacing:0;font-size:.9rem}
+.nf__foot i{display:block;width:1px;height:1rem;background:rgba(201,145,138,.6)}
+@media (max-width:760px){
+  .nf__lines{grid-template-columns:minmax(0,1fr);gap:1.4rem}
+  .nf__lang{padding-block-start:1rem}
+}

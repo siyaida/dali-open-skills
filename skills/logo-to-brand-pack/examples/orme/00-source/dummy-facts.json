@@ -1,0 +1,77 @@
+{
+  "_status": "DUMMY DATA. Every value below is an invented placeholder agreed with the user, because the real company data arrives later. Nothing here is a fact about the company. Every builder reads company facts from this file only, so the real data can replace it in one pass (scripts/data_swap.py).",
+  "_rules": [
+    "Use these values as written. Invent no further facts (no extra figures, clients, awards, people, partners).",
+    "Identifiers that could match a real entity (company number, trade register, VAT, insurance policy, postcode) are all zeros on purpose. Keep them zeros.",
+    "Phone numbers are in a range reserved for fiction (+1 555 0100 to 0199), so they reach nobody.",
+    "The address is a placeholder street in a placeholder town. Even so, hide map links and draw the location page at city level until the address is real: a dummy address can turn out to be a real street.",
+    "Projects are placeholders. Never show an AI picture as a photograph of one of these projects; project cards use drawings, Blender renders or a neutral brand panel until real photos arrive.",
+    "Name no person. Team = roles and trades.",
+    "_known holds what is already real (the name). It is not dummy data, so the films may carry it; the swap tools ignore every key that starts with an underscore."
+  ],
+
+  "_known": {
+    "names": {
+      "fr": "Orme Construction",
+      "en": "Orme Construction",
+      "ar": "أورم للإنشاءات",
+      "ar_note": "Arabic form drafted by the copy agent (transliteration + 'for construction'): to_confirm. The logo itself is Latin only and is never re-typeset."
+    }
+  },
+  "legal_form": "SAS",
+
+  "founded": 2009,
+  "headcount": 58,
+  "site_teams": 7,
+  "projects_delivered": 140,
+  "built_area_m2": 185000,
+
+  "hq": {
+    "street": "12 rue de l'Exemple",
+    "postcode": "00000",
+    "city": "Ville-Exemple",
+    "country": "France"
+  },
+  "phone": "+1 555 0102",
+  "mobile_whatsapp": "+1 555 0112",
+  "email": "contact@orme-construction.example",
+  "website": "orme-construction.example",
+  "hours": {
+    "fr": "Du lundi au vendredi, 8 h – 18 h",
+    "en": "Monday to Friday, 8 am – 6 pm",
+    "ar": "من الاثنين إلى الجمعة، 8:00 – 18:00"
+  },
+
+  "legal": {
+    "company_number": "000 000 000 00000",
+    "trade_register": "RCS 000 000 000",
+    "vat": "FR00 000000000",
+    "share_capital_eur": 0,
+    "publication_director": "Le Président de la société",
+    "host": "to be supplied"
+  },
+
+  "credentials": [
+    { "name": "Assurance décennale et responsabilité civile professionnelle", "detail": "Mandatory for builders in France. Insurer and policy number to be supplied.", "dummy": true },
+    { "name": "RGE (Reconnu Garant de l'Environnement)", "detail": "Placeholder: needed for energy-renovation work eligible for public aid.", "dummy": true }
+  ],
+
+  "services": [
+    { "key": "new_build", "fr": "Construction neuve", "en": "New build", "ar": "البناء الجديد" },
+    { "key": "structural", "fr": "Gros œuvre", "en": "Structural works", "ar": "الأعمال الإنشائية" },
+    { "key": "renovation", "fr": "Réhabilitation et rénovation", "en": "Refurbishment and renovation", "ar": "إعادة التأهيل والترميم" },
+    { "key": "energy_retrofit", "fr": "Rénovation énergétique", "en": "Energy retrofit", "ar": "التجديد الطاقي" }
+  ],
+
+  "projects": [
+    { "title_fr": "Résidence de 42 logements", "type": "new_build", "place": "Ville-Exemple", "year": 2023, "size": "3 100 m²" },
+    { "title_fr": "Rénovation énergétique d'une copropriété", "type": "energy_retrofit", "place": "Ville-Exemple", "year": 2024, "size": "120 lots" }
+  ],
+
+  "team_roles": [
+    { "fr": "Direction", "en": "Management", "ar": "الإدارة" },
+    { "fr": "Bureau d'études et méthodes", "en": "Engineering and methods office", "ar": "مكتب الدراسات والأساليب" },
+    { "fr": "Conducteurs de travaux", "en": "Project managers", "ar": "مديرو المشاريع" },
+    { "fr": "Chefs de chantier et compagnons", "en": "Site supervisors and skilled trades", "ar": "رؤساء المواقع والحرفيون" }
+  ]
+}

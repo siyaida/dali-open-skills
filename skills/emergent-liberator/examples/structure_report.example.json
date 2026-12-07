@@ -1,0 +1,49 @@
+{
+  "schema_version": "2",
+  "agent": "liberator-structure-mapper",
+  "wave": 1,
+  "status": "ok",
+  "started_at": "2026-12-07T10:00:00Z",
+  "finished_at": "2026-12-07T10:02:41Z",
+  "needs_decision": [],
+  "data": {
+    "layout": "root",
+    "package_manager": "yarn",
+    "ecosystems": [
+      {"name": "python", "version": "3.11", "manifests": ["backend/requirements.txt"]},
+      {"name": "node", "version": "20", "manifests": ["frontend/package.json", "frontend/yarn.lock"], "build_tool": "craco"}
+    ],
+    "entrypoints": {
+      "backend": "backend/server.py:app",
+      "frontend": "frontend/src/index.js",
+      "cron": [".emergent/cron/digest.yml"]
+    },
+    "api_routes": [
+      {"method": "GET", "path": "/api/", "file": "backend/server.py", "line": 41, "auth": false},
+      {"method": "POST", "path": "/api/auth/session", "file": "backend/server.py", "line": 58, "auth": false},
+      {"method": "GET", "path": "/api/auth/me", "file": "backend/server.py", "line": 91, "auth": true},
+      {"method": "POST", "path": "/api/tenders", "file": "backend/server.py", "line": 120, "auth": true},
+      {"method": "POST", "path": "/api/tenders/{tender_id}/draft", "file": "backend/server.py", "line": 166, "auth": true},
+      {"method": "POST", "path": "/api/billing/checkout", "file": "backend/server.py", "line": 231, "auth": true},
+      {"method": "POST", "path": "/api/webhook/stripe", "file": "backend/server.py", "line": 262, "auth": false}
+    ],
+    "health_route_present": false,
+    "tests": {
+      "runner": "pytest",
+      "files": ["backend_test.py"],
+      "needs_network": ["backend_test.py"]
+    },
+    "infra_files": {
+      "dockerfile_present": false,
+      "docker_compose_present": false,
+      "caddyfile_present": false,
+      "supervisor_config_present": false,
+      "ci_present": false,
+      "readme_present": true,
+      "license_present": false,
+      "emergent_folder_present": true,
+      "test_result_md_present": true,
+      "memory_folder_present": true
+    }
+  }
+}

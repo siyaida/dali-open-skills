@@ -1,0 +1,27 @@
+{
+  "name": "Lumora brand film (fictional example)",
+  "aspect": "9:16",
+  "fps": 30,
+  "bg": "#11141B",
+  "out": "out/Lumora-Film-EN-9x16.mp4",
+  "poster_at": 27.5,
+  "beats": [
+    {"id": "intro", "clip": "bumpers/intro-9x16.mp4", "dur": 2.5},
+    {"id": "s01",   "clip": "clips/s01.mp4", "dur": 5.0},
+    {"id": "s02",   "clip": "clips/s02.mp4", "dur": 5.0},
+    {"id": "s03",   "clip": "clips/s03.mp4", "dur": 5.0},
+    {"id": "ui",    "still": "ui/lumora-board.png", "motion": "push-in", "dur": 4.0},
+    {"id": "s05",   "clip": "clips/s05.mp4", "dur": 5.0},
+    {"id": "outro", "clip": "bumpers/outro-en-9x16.mp4", "dur": 3.5}
+  ],
+  "voice": {"mode": "continuous", "file": "audio/vo-en.mp3", "at": 0.3, "volume": 1.0},
+  "music": {"file": "audio/bed.mp3", "volume": 0.18, "mode": "constant", "fade_in": 1.0, "fade_out": 1.5},
+  "locales": {
+    "en": {},
+    "ar": {
+      "out": "out/Lumora-Film-AR-9x16.mp4",
+      "voice": {"mode": "continuous", "file": "audio/vo-ar.mp3", "at": 0.3, "volume": 1.0},
+      "beats": {"outro": {"clip": "bumpers/outro-ar-9x16.mp4"}}
+    }
+  }
+}

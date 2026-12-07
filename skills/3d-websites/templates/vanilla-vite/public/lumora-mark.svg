@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">Lumora</title>
+  <circle cx="32" cy="32" r="30" fill="#11141B"/>
+  <path d="M32 12 L48 40 L16 40 Z" fill="none" stroke="#5B8CFF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 40 L32 52" stroke="#F2B84B" stroke-width="4" stroke-linecap="round"/>
+</svg>

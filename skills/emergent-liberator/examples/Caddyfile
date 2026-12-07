@@ -1,0 +1,32 @@
+# Caddyfile for a liberated Emergent app.
+# DOMAIN=app.fieldnote.example -> automatic HTTPS (DNS must point here, ports 80 and 443 open)
+# DOMAIN=:80                   -> plain HTTP, for a local test run
+{
+	email {$CADDY_EMAIL}
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	# Every backend route starts with /api (Emergent convention, kept on purpose).
+	handle /api/* {
+		reverse_proxy backend:8000
+	}
+
+	handle {
+		reverse_proxy frontend:80
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

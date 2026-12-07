@@ -1,0 +1,36 @@
+{
+  "_note": "Written by the copy agent in a dummy-data run (trimmed example). For each value taken from the dummy file: its path there, the copy keys that print it in each language, and the deliverables that show it. 'derived' lists wording that COUNTS something and must be reworded by hand if the real lists differ.",
+  "source": "00-source/dummy-facts.json",
+  "values": [
+    { "dummy_path": "founded", "value": 2009,
+      "copy_keys": { "fr": ["profile.about.lead", "profile.about.facts[0].value"], "en": ["profile.about.lead", "profile.about.facts[0].value"], "ar": ["profile.about.lead", "profile.about.facts[0].value"] },
+      "printed_by": ["profile: About", "website: About"] },
+    { "dummy_path": "headcount", "value": 58,
+      "copy_keys": { "fr": ["profile.about.lead"], "en": ["profile.about.lead"], "ar": ["profile.about.lead"] },
+      "printed_by": ["profile: About", "website: About"] },
+    { "dummy_path": "projects_delivered", "value": 140,
+      "copy_keys": { "fr": ["profile.about.facts[1].value"], "en": ["profile.about.facts[1].value"], "ar": ["profile.about.facts[1].value"] },
+      "printed_by": ["profile: About"] },
+    { "dummy_path": "built_area_m2", "value": 185000,
+      "copy_keys": { "fr": ["profile.about.facts[2].value"], "en": ["profile.about.facts[2].value"], "ar": ["profile.about.facts[2].value"] },
+      "printed_by": ["profile: About"], "formats": { "fr": "185 000 m²", "en": "185,000 m²", "ar": "185,000 م²" } },
+    { "dummy_path": "phone", "value": "+1 555 0102",
+      "copy_keys": { "fr": ["profile.contact.phone"], "en": ["profile.contact.phone"], "ar": ["profile.contact.phone"] },
+      "printed_by": ["profile: Contact, back cover", "website: footer, contact"] },
+    { "dummy_path": "email", "value": "contact@orme-construction.example",
+      "copy_keys": { "fr": ["profile.contact.email"], "en": ["profile.contact.email"], "ar": ["profile.contact.email"] },
+      "printed_by": ["profile: Contact", "website: footer, contact, JSON-LD"] },
+    { "dummy_path": "hq.street", "value": "12 rue de l'Exemple",
+      "copy_keys": { "fr": ["profile.location.address_lines[0]", "website.legal.lines[2]"], "en": ["profile.location.address_lines[0]", "website.legal.lines[2]"], "ar": ["profile.location.address_lines[0]", "website.legal.lines[2]"] },
+      "printed_by": ["profile: Location", "website: contact, legal notice, JSON-LD"] },
+    { "dummy_path": "hq.city", "value": "Ville-Exemple",
+      "copy_keys": { "fr": ["profile.location.address_lines[1]", "profile.projects.items[*].meta", "website.legal.lines[2]"], "en": ["same as fr"], "ar": ["same as fr"] },
+      "printed_by": ["profile: Location, projects", "website: contact, legal notice"] }
+  ],
+  "derived": [
+    "profile.about.lead (all languages): 'sept équipes' / 'seven site teams' / 'سبعة فرق' spells site_teams (7) as a word; reword if the real count differs.",
+    "profile.services.heading (all languages): 'Quatre métiers' / 'Four trades' / 'أربعة تخصصات' counts services; the real data lists three, so reword and switch off energy_retrofit in the profile config and the site generator.",
+    "profile.projects.items: two placeholder projects in two places (profile.projects and the website's project cards); replace both lists, not one."
+  ],
+  "films": "No value from the dummy file appears in any voice-over, title or end card (checked with data_swap.py check --films-only). The end card is the logo and the tagline only."
+}

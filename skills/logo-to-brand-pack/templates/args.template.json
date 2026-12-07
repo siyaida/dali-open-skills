@@ -1,0 +1,30 @@
+{
+  "_help": "Copy to <root>/00-source/args.json. Required: root, logoFile, company.en. Everything else has a default (shown here). Filled examples: examples/qistas/args.json, examples/orme/args.json. Keys starting with _ are ignored. Optional extra key: skillsDir, where other skills are installed (default ~/.claude/skills), used to find the blender-brand-film skill.",
+
+  "root": "/absolute/path/to/the/project",
+  "slug": "brand",
+  "company": { "en": "Company Name", "local": "the name in the local script, if any", "fileName": "Company" },
+  "sector": "what the company does, in a few words",
+  "place": "city or region, if public",
+  "logoFile": "00-source/logo.svg",
+  "logoNotes": "Describe the logo: background, mark and its separable parts, wordmark lines and scripts, colours with hex values.",
+
+  "languages": { "primary": "ar", "secondary": "en", "extra": [] },
+  "look": "palette and mood taken from the logo; what to avoid",
+  "positioningHint": "one sharp idea from the name or from what the company visibly does",
+  "schemaType": "Organization",
+  "legalPages": "privacy, disclaimer",
+  "profileSections": ["Cover", "About us", "Vision & Mission", "Values", "Services / Sectors", "Why us", "Team", "Contact", "Location (HQ)"],
+  "markHint": "how to build the mark in 3D (optional)",
+  "bumperConcept": "the bumper's motion idea (optional)",
+
+  "data": { "mode": "researched", "file": "00-source/dummy-facts.json" },
+  "providers": ["fal", "Replicate", "Google AI", "ElevenLabs direct (voice, sound effects)", "treg"],
+
+  "video": { "width": 1280, "height": 720, "fps": 30, "bumperSeconds": "8 to 9", "filmSeconds": "35 to 45" },
+  "stills": { "master": true },
+  "render": { "cloud": "auto", "localMinutes": 25, "runpodCapUsd": 5, "maxPods": 2, "localGpu": "the local GPU" },
+  "caps": { "imagesUsd": 8, "videoUsd": 30, "voiceUsd": 5, "soundUsd": 3 },
+
+  "resumeNotes": {}
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Example output: the Arabic home page of the Qistas site, trimmed to its first sections. In a real run
+     tools/build.py writes every page in every language from copy.<lang>.json; nothing here is typed by
+     hand. Fictional firm; all links are relative so the site also works from a sub-folder of the hub. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قسطاس للمحاماة | مشورة بميزان</title>
+<meta name="description" content="مكتب محاماة تجاري: تأسيس الشركات، العقود التجارية، والتحكيم التجاري. بالعربية والإنجليزية.">
+<link rel="alternate" hreflang="ar" href="https://qistas.example/">
+<link rel="alternate" hreflang="en" href="https://qistas.example/en/">
+<link rel="alternate" hreflang="x-default" href="https://qistas.example/">
+<meta property="og:title" content="قسطاس للمحاماة | مشورة بميزان">
+<meta property="og:locale" content="ar">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "LegalService", "name": "قسطاس للمحاماة", "alternateName": "Qistas Law Firm",
+ "url": "https://qistas.example/", "email": "hello@qistas.example", "telephone": "+1 555 0101", "foundingDate": "2019",
+ "address": {"@type": "PostalAddress", "streetAddress": "Level 9, Example Tower, 12 Harbour Road"},
+ "knowsLanguage": ["ar", "en"]}
+</script>
+<style>
+  :root { --green: #14352B; --brass: #B8934A; --stone: #ECE7DD; --ink: #14352B;
+    --display: "Noto Naskh Arabic", "Amiri", "Geeza Pro", serif; --body: "Noto Sans Arabic", "Segoe UI", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 400 17px/1.9 var(--body); color: var(--ink); background: var(--stone); }
+  a { color: inherit; }
+  .wrap { width: min(100% - 40px, 1160px); margin-inline: auto; }
+  .nav { position: sticky; top: 0; z-index: 5; background: var(--green); color: var(--stone); }
+  .nav .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
+  .nav .brand { font: 700 22px var(--display); text-decoration: none; margin-inline-end: auto; }
+  .nav a { text-decoration: none; font-size: 15px; }
+  .nav .lang { border: 1px solid color-mix(in srgb, var(--brass) 60%, transparent); padding: 2px 12px; border-radius: 999px; }
+  .hero { background: radial-gradient(120% 90% at 80% 10%, #1d4a3c, var(--green) 65%); color: var(--stone); padding: 120px 0 110px; }
+  .hero h1 { font: 700 clamp(38px, 6vw, 72px)/1.35 var(--display); margin: 0; max-width: 16ch; }
+  .hero p { max-width: 54ch; margin: 20px 0 34px; color: color-mix(in srgb, var(--stone) 82%, transparent); }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: 600; margin-inline-end: 10px; }
+  .btn.primary { background: var(--brass); color: #10261f; }
+  .btn.ghost { border: 1px solid var(--brass); color: var(--stone); }
+  section.block { padding: 84px 0; }
+  h2 { font: 700 clamp(28px, 3.4vw, 40px)/1.4 var(--display); margin: 0 0 30px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #d8d1c3; border-radius: 10px; padding: 26px; }
+  .card h3 { font: 700 21px/1.5 var(--display); margin: 0 0 6px; }
+  .card p { margin: 0 0 12px; color: #3c5249; }
+  .card ul { margin: 0; padding-inline-start: 20px; font-size: 15px; }
+  .note { font-size: 14px; color: #5c6b65; border-inline-start: 3px solid var(--brass); padding-inline-start: 14px; }
+  footer { background: var(--green); color: var(--stone); padding: 36px 0; font-size: 15px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 30px; }
+  @media (prefers-reduced-motion: no-preference) { .hero h1 { animation: rise .9s ease both; } @keyframes rise { from { opacity: 0; transform: translateY(12px); } } }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="القائمة الرئيسية"><div class="wrap">
+  <a class="brand" href="./">قسطاس للمحاماة</a>
+  <a href="about/">من نحن</a><a href="practice/">مجالات العمل</a><a href="faq/">أسئلة شائعة</a><a href="contact/">تواصل</a>
+  <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>المشورة القانونية، موزونة.</h1>
+  <p>نعمل مع الشركات في تأسيسها وعقودها ونزاعاتها، ونقول لها بوضوح أين يقع الثقل.</p>
+  <a class="btn primary" href="contact/">احجز استشارة</a><a class="btn ghost" href="practice/">مجالات العمل</a>
+</div></header>
+
+<main>
+<section class="block"><div class="wrap">
+  <h2>مجالات العمل</h2>
+  <div class="cards">
+    <article class="card"><h3>تأسيس الشركات والحوكمة</h3><p>شركة تقوم على أساس سليم من اليوم الأول.</p>
+      <ul><li>اختيار الشكل القانوني وتأسيس الكيان</li><li>عقود التأسيس واتفاقيات الشركاء</li><li>متطلبات الحوكمة السنوية</li></ul></article>
+    <article class="card"><h3>العقود التجارية</h3><p>عقود تُقرأ قبل أن تُوقَّع.</p>
+      <ul><li>صياغة عقود التوريد والخدمات والوكالة</li><li>مراجعة العقود قبل التوقيع</li><li>التفاوض على البنود نيابة عن العميل</li></ul></article>
+    <article class="card"><h3>التحكيم التجاري وتسوية النزاعات</h3><p>حين يقع الخلاف، نزن الخيارات قبل الخطوة الأولى.</p>
+      <ul><li>تقييم النزاع وطرق تسويته</li><li>التمثيل في التحكيم التجاري</li><li>التسوية الودية والوساطة</li></ul></article>
+  </div>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap">
+  <h2>أسئلة شائعة</h2>
+  <p class="note">إجابات عامة للتعريف فقط، وليست استشارة قانونية. لكل حالة تفاصيلها.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>قسطاس للمحاماة · قانون الأعمال، بوضوح.</span>
+  <a href="mailto:hello@qistas.example" dir="ltr">hello@qistas.example</a>
+  <a href="tel:+15550101" dir="ltr">+1 555 0101</a>
+  <a href="privacy/">سياسة الخصوصية</a>
+</div></footer>
+</body>
+</html>

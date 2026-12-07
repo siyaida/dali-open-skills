@@ -1,0 +1,52 @@
+{
+  "_readme": "Copy to bridge.config.json (keep it out of git). No secrets in this file: API keys come from the environment variables named below.",
+
+  "twenty": {
+    "baseUrl": "https://crm.lumora.example",
+    "mcpUrl": "https://crm.lumora.example/mcp",
+    "workspace": "Lumora",
+    "apiKeyEnv": "TWENTY_API_KEY",
+    "_cloud_note": "Twenty Cloud: REST base https://api.twenty.com, MCP at https://<your-workspace>.twenty.com/mcp"
+  },
+
+  "apollo": {
+    "apiKeyEnv": "APOLLO_API_KEY",
+    "maxCreditsPerRun": 25,
+    "revealPersonalEmails": false
+  },
+
+  "market": {
+    "name": "DACH pilot",
+    "countries": ["Germany", "Austria", "Switzerland"],
+    "cities": [],
+    "cityAliases": { "Munich": ["München"], "Zurich": ["Zürich"] },
+    "matchOn": "either",
+    "unknownCountry": "hold"
+  },
+
+  "dedupe": {
+    "onMatch": "fill-empty",
+    "neverMatchCompaniesByNameOnly": true
+  },
+
+  "mapping": {
+    "mapPhones": false,
+    "revenueCurrency": "USD",
+    "companyDefaults": {},
+    "personDefaults": {},
+    "segmentField": null,
+    "segments": {
+      "Clinics": ["clinic", "dental", "medical center", "healthcare"],
+      "Real estate": ["real estate", "property", "developer", "construction"]
+    }
+  },
+
+  "ids": {
+    "_note": "Workspace-specific record IDs. Find them with the Twenty MCP (find_many workspace members) or the API Playground.",
+    "ownerWorkspaceMemberIds": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002"
+    ],
+    "opportunityStage": "NEW"
+  }
+}

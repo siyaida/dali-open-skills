@@ -1,0 +1,29 @@
+---
+// One place for every tag search engines and link previews read.
+// Keep old titles and descriptions unless the owner approves new ones; seo-diff.mjs lists changes.
+import { site } from '../data/site.js'
+
+interface Props {
+  title: string
+  description?: string
+  image?: string      // 1200x630 PNG or JPEG in public/, e.g. "/og/home.png" (SVG is not shown by most apps)
+  noindex?: boolean
+  jsonld?: Record<string, unknown> | Record<string, unknown>[]
+}
+const { title, description = site.description, image, noindex = false, jsonld } = Astro.props
+const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).toString()
+const fullTitle = title === site.name ? `${site.name}: ${site.tagline}` : `${title} | ${site.name}`
+const imageUrl = image ? new URL(image, Astro.site ?? site.url).toString() : null
+---
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{noindex && <meta name="robots" content="noindex" />}
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={site.name} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+{imageUrl && <meta property="og:image" content={imageUrl} />}
+<meta name="twitter:card" content={imageUrl ? 'summary_large_image' : 'summary'} />
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}

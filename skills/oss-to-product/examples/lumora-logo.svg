@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="Lumora">
+  <title>Lumora (fictional brand, example logo)</title>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="#11141B"/>
+  <circle cx="32" cy="33" r="14" fill="none" stroke="#5B8CFF" stroke-width="5"/>
+  <circle cx="42" cy="22" r="6" fill="#F2B84B"/>
+  <text x="80" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#11141B" letter-spacing="-0.5">Lumora</text>
+</svg>

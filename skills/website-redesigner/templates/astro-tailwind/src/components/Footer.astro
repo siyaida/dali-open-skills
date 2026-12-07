@@ -1,0 +1,24 @@
+---
+import { site } from '../data/site.js'
+const year = new Date().getFullYear()
+---
+<footer class="bg-graphite text-paper">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-3 sm:px-6">
+    <div>
+      <p class="text-lg font-bold">{site.name}</p>
+      <p class="mt-1 text-concrete" lang="fr">« {site.taglineFr} »</p>
+    </div>
+    <address class="not-italic text-concrete">
+      {site.address.street}<br />
+      {site.address.postalCode} {site.address.locality}<br />
+      <a class="text-paper underline" href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a><br />
+      <a class="text-paper underline" href={`mailto:${site.email}`}>{site.email}</a>
+    </address>
+    <nav aria-label="Footer">
+      <ul class="space-y-2">
+        {site.nav.map((item) => <li><a class="underline" href={item.href}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+  <p class="border-t border-paper/10 px-4 py-4 text-center text-sm text-concrete">© {year} {site.legalName}. A fictional company used for examples.</p>
+</footer>

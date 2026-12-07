@@ -1,0 +1,309 @@
+{
+  "_note": "Copy skeleton: every key the site reads, written by the orchestrator in phase 3 before any copy agent starts. Fixed strings (logo name and baseline, ids, product names, sizes) are final; text marked 'Draft:' is a placeholder the copywriters replace. The engine builds against this file while the real copy is being written.",
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "site_name": "Maison Nadi",
+    "title": "Maison Nadi · Scent, at home",
+    "description": "Draft: Maison Nadi's fragrances for home linen, imagined for the homes and the hospitality of the Gulf. A concept preview.",
+    "og_title": "Maison Nadi · Scent, at home",
+    "og_description": "Draft: One drop, and the linen keeps it. Maison Nadi's fragrances for home textiles, imagined for the Gulf."
+  },
+  "nav": {
+    "wordmark": "MAISON NADI",
+    "baseline": "SCENT, AT HOME",
+    "wordmark_other": "ميزون ندي",
+    "baseline_other": "العطر يسكن البيت",
+    "tag": "Fragrances for linen",
+    "languages_label": "Language",
+    "skip": "Skip to content",
+    "scroll": "Scroll",
+    "beat_labels": [
+      "The drop",
+      "The fall",
+      "The fibre",
+      "The gestures",
+      "The wardrobe",
+      "The Gulf",
+      "The house",
+      "The mark",
+      "The invitation"
+    ]
+  },
+  "loader": {
+    "label": "Maison Nadi"
+  },
+  "drop": {
+    "eyebrow": "Maison Nadi · Fragrances for linen",
+    "headline": "Scent lives in linen.",
+    "headline_em": "lives",
+    "sub": "Draft: The fragrances Maison Nadi makes for home linen, imagined for the homes and the hospitality of the Gulf.",
+    "cue": "Follow the drop"
+  },
+  "fall": {
+    "lines": [
+      "Draft: It starts as a single drop of dew.",
+      "Draft: It falls, and the linen drinks it in.",
+      "Now the cloth carries the house."
+    ],
+    "caption": "Draft: One drop, and a room remembers who lives there."
+  },
+  "fibre": {
+    "eyebrow": "Inside the weave",
+    "headline": "Held in the fibre, not on it.",
+    "headline_em": "in the fibre",
+    "body": "Draft: Maison Nadi says its fragrances are made to bind to the fibre. That, the maker says, is why the scent is still there after drying, for days.",
+    "claims": [
+      {
+        "label": "Fibre-bound fragrance",
+        "note": "as Maison Nadi describes it"
+      },
+      {
+        "label": "Lasting for days",
+        "note": "Draft: in the maker's words: “plusieurs jours de fraîcheur”"
+      },
+      {
+        "label": "Tested on sensitive skin",
+        "note": "Draft: stated by the maker for its laundry and fabric fragrances"
+      },
+      {
+        "label": "Refillable bottles",
+        "note": "Draft: for the eau de linge and the mist, according to the maker"
+      },
+      {
+        "label": "Made in France",
+        "note": "Draft: the whole Linge collection, as stated by the maker"
+      }
+    ]
+  },
+  "range": {
+    "eyebrow": "The Linge collection by Maison Nadi",
+    "headline": "Three gestures. One house.",
+    "headline_em": "One house",
+    "intro": "Draft: One fragrance, and three ways of giving it to a cloth.",
+    "gestures": [
+      {
+        "number": "01",
+        "name": "In the wash",
+        "product": "Eau de linge",
+        "size": "500 ml",
+        "body": "Draft: A concentrated fragrance, poured where the softener goes. It works at the last rinse, by machine or by hand.",
+        "detail": "Draft: One to three caps for a 6 kg load, according to the maker."
+      },
+      {
+        "number": "02",
+        "name": "On the fabric",
+        "product": "Brume de tissu",
+        "size": "200 ml",
+        "body": "Draft: A mist for everything that is not washed every day: the curtains, the cushions, a scarf on its way out of the door.",
+        "detail": "Draft: For most fabrics; the maker advises a test on a hidden corner first."
+      },
+      {
+        "number": "03",
+        "name": "For one wash",
+        "product": "Dose",
+        "size": "25 ml",
+        "body": "Draft: One dose, one wash. A way to meet a scent before choosing it, or to slip one into a suitcase.",
+        "detail": "Draft: One dose for a 6 kg load, according to the maker."
+      }
+    ],
+    "companions_title": "Two quiet companions",
+    "companions": [
+      {
+        "product": "Sachets d'armoire",
+        "size": "3 sachets",
+        "body": "Draft: Cotton sachets for drawers and wardrobes, so folded linen keeps the same scent."
+      },
+      {
+        "product": "Coffret",
+        "size": "3 × 25 ml",
+        "body": "Draft: Three doses to discover the collection, in a box made to be given."
+      }
+    ],
+    "photo_credit": "Draft: Product photographs: placeholders for the maker's own photos"
+  },
+  "wardrobe": {
+    "eyebrow": "The scent wardrobe",
+    "headline": "Dress the house in a scent.",
+    "headline_em": "a scent",
+    "intro": "Draft: Twelve fragrances, hung like cloth. Touch one, and the mark wears it.",
+    "hint": "Touch a cloth",
+    "scents": [
+      {
+        "id": "musc-clair",
+        "name": "Musc Clair",
+        "mood": "A pale hush, close to skin"
+      },
+      {
+        "id": "coton-lave",
+        "name": "Coton Lavé",
+        "mood": "Sheets drying in full sun"
+      },
+      {
+        "id": "the-blanc",
+        "name": "Thé Blanc",
+        "mood": "A quiet morning, the first cup"
+      },
+      {
+        "id": "fleur-doranger",
+        "name": "Fleur d'Oranger",
+        "mood": "A courtyard in blossom at noon"
+      },
+      {
+        "id": "rose-poudree",
+        "name": "Rose Poudrée",
+        "mood": "Powder on a marble dressing table"
+      },
+      {
+        "id": "figue-verte",
+        "name": "Figue Verte",
+        "mood": "Green shade under a garden wall"
+      },
+      {
+        "id": "neroli",
+        "name": "Néroli",
+        "mood": "Bright, clean, an open window"
+      },
+      {
+        "id": "santal-doux",
+        "name": "Santal Doux",
+        "mood": "Warm wood, a slow afternoon"
+      },
+      {
+        "id": "ambre-doux",
+        "name": "Ambre Doux",
+        "mood": "Lamplight on folded wool"
+      },
+      {
+        "id": "jasmin-de-nuit",
+        "name": "Jasmin de Nuit",
+        "mood": "A terrace after the heat"
+      },
+      {
+        "id": "cedre",
+        "name": "Cèdre",
+        "mood": "A pressed collar, a cool hall"
+      },
+      {
+        "id": "oud-fume",
+        "name": "Oud Fumé",
+        "mood": "A late majlis, the last coal"
+      }
+    ],
+    "mood_note": "Draft: The moods are our reading of the names, not a list of ingredients."
+  },
+  "gulf": {
+    "eyebrow": "The textiles of Gulf life",
+    "headline": "Here, every cloth already wears a scent.",
+    "headline_em": "already",
+    "intro": "Draft: Bukhoor in the folds of a garment, oud in the majlis. In the Gulf, a home is recognised by its scent.",
+    "chapters": [
+      {
+        "id": "thobe",
+        "title": "The thobe",
+        "body": "Draft: Pressed every morning, it asks for a scent as sharp as its crease."
+      },
+      {
+        "id": "abaya",
+        "title": "The abaya",
+        "body": "Draft: It moves, and leaves its scent in the air behind it."
+      },
+      {
+        "id": "majlis",
+        "title": "The majlis",
+        "body": "Draft: Where guests are received, every cushion speaks for the family."
+      },
+      {
+        "id": "guest-bed",
+        "title": "The guest bed",
+        "body": "Draft: A guest remembers the sheets long after the room."
+      }
+    ]
+  },
+  "house": {
+    "eyebrow": "The proposal",
+    "headline": "A house of its own, in the Gulf.",
+    "headline_em": "in the Gulf",
+    "intro": "Draft: Maison Nadi's fragrances are made in France. This is the Gulf house we would like to build for them.",
+    "pillars": [
+      {
+        "title": "Arabic first",
+        "body": "Draft: Named, written and told in Arabic first, with English and French beside it. Never a translation made after the fact."
+      },
+      {
+        "title": "Homes and retail",
+        "body": "Draft: The whole collection within reach of Gulf homes: online, and in the places where people choose their perfumes."
+      },
+      {
+        "title": "Hotels and laundries",
+        "body": "Draft: A signature for the linen of hotels and residences: the scent a guest would know before the room itself."
+      },
+      {
+        "title": "Care on the ground",
+        "body": "Draft: Advice, stock and service close to the customer, in the language and at the hours of the region."
+      }
+    ],
+    "note": "Draft: Nothing here is signed. All of it is an invitation."
+  },
+  "play": {
+    "eyebrow": "The mark",
+    "headline": "A mark you can hold.",
+    "headline_em": "hold",
+    "intro": "Draft: A dome, a bowl and a drop of dew. Turn it, dress it, weave it. Let the drop fall.",
+    "hint_drag": "Drag to turn",
+    "hint_drop": "Touch the drop",
+    "materials_label": "Material",
+    "materials": [
+      "Satin",
+      "Linen",
+      "Rose thread",
+      "Velvet"
+    ],
+    "modes_label": "Mode",
+    "modes": [
+      "Mark",
+      "Pattern"
+    ],
+    "applied_title": "On cloth",
+    "applied": [
+      "Embroidered",
+      "Woven",
+      "Draped"
+    ]
+  },
+  "close": {
+    "headline": "Let the scent come home.",
+    "headline_em": "home",
+    "body": "Draft: If this is the Maison Nadi you would like to see in the Gulf, a word is enough. We would be glad to begin.",
+    "form": {
+      "name": "Your name",
+      "email": "Your email",
+      "message": "A word for us",
+      "submit": "Send",
+      "sending": "Sending…",
+      "success": "Draft: Thank you. Your word has reached us, and we will write back.",
+      "error": "Draft: It did not go through. Please try again."
+    }
+  },
+  "footer": {
+    "concept": "Draft: Concept preview. Maison Nadi is a fictional house invented for this example; its products, scents and claims are invented too. Every image on this page is a labelled placeholder.",
+    "rights": "Draft: Maison Nadi in the Gulf: a proposal, not yet a company.",
+    "top": "Back to the top"
+  },
+  "alt": {
+    "mark": "Draft: The Maison Nadi mark: a dome over a bowl, with a drop of dew between them",
+    "thobe": "Draft: A pressed white thobe and a folded headscarf on a dark wood valet",
+    "abaya": "Draft: Black abaya cloth in motion, catching warm evening light",
+    "majlis": "Draft: A contemporary majlis with low seating and woven cushions in evening light",
+    "guest_bed": "Draft: Crisp white bed linen turned down at dusk",
+    "weave": "Draft: Close view of pale and rose threads crossing",
+    "mark_embroidered": "Draft: The Maison Nadi mark embroidered in rose thread on pale linen",
+    "mark_jacquard": "Draft: The Maison Nadi mark woven into dark jacquard as a repeating pattern",
+    "mark_satin": "Draft: The Maison Nadi mark as a sculpture half covered by pale satin",
+    "product_wash": "Draft: Maison Nadi Eau de linge, 500 ml bottle",
+    "product_mist": "Draft: Maison Nadi Brume de tissu, 200 ml bottle",
+    "product_dose": "Draft: Maison Nadi Dose, single 25 ml dose",
+    "product_sachet": "Draft: Maison Nadi Sachets d'armoire, three cotton sachets",
+    "product_gift": "Draft: Maison Nadi Coffret, three 25 ml doses in a gift box"
+  }
+}

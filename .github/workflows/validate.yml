@@ -1,0 +1,25 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Validate skills and marketplace
+        run: python scripts/validate_skills.py
+      - name: Marketplace manifest matches the skill folders
+        run: python scripts/build_marketplace.py --check
+      - name: Compile Python scripts
+        run: python -m compileall -q skills scripts
+      - name: Check shell scripts parse
+        run: |
+          find skills -name '*.sh' -print0 | xargs -0 -r -n1 bash -n

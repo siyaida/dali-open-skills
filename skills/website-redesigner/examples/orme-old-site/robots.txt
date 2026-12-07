@@ -1,0 +1,4 @@
+# Test fixture for the website-redesigner skill (a fictional company).
+User-agent: *
+Disallow: /admin/
+Crawl-delay: 1

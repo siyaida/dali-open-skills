@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+  <title id="t">Orme Construction (fictional brand, example input for logo-to-brand-pack)</title>
+  <!-- Invented for this repository. Five flat slabs with graphite joints between them: a tall central
+       slab (the focal element), two lower side slabs and two angled canopy slabs. All edges are
+       straight. The wordmark is live text in common system fonts on purpose. -->
+  <rect width="1200" height="500" fill="#23262B"/>
+  <g fill="#E8732A">
+    <polygon points="120,262 180,242 180,400 120,400"/>
+    <polygon points="190,150 250,130 250,400 190,400"/>
+    <polygon points="260,242 320,262 320,400 260,400"/>
+    <polygon points="108,236 180,170 180,228 108,252"/>
+    <polygon points="332,236 260,170 260,228 332,252"/>
+  </g>
+  <rect x="96" y="410" width="248" height="8" fill="#D9D6D0"/>
+  <text x="410" y="318" font-size="168" font-weight="900" letter-spacing="6" fill="#D9D6D0"
+        font-family="'Arial Black','Helvetica Neue',Arial,sans-serif">ORME</text>
+  <text x="414" y="384" font-size="40" font-weight="600" letter-spacing="17" fill="#D9D6D0"
+        font-family="'Helvetica Neue',Arial,sans-serif">CONSTRUCTION</text>
+</svg>

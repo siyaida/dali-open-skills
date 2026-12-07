@@ -1,0 +1,6 @@
+# Built output and local state: never commit, never deploy anything but _deploy/ itself.
+_deploy/
+.gate-salt
+.netlify/
+.env
+__pycache__/

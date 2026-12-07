@@ -1,0 +1,21 @@
+{
+  "root": "/projects/qistas-brand-pack",
+  "slug": "qistas",
+  "company": { "en": "Qistas Law Firm", "local": "قسطاس للمحاماة", "fileName": "Qistas" },
+  "sector": "boutique commercial law firm",
+  "place": "a Gulf city",
+  "logoFile": "00-source/qistas-logo.svg",
+  "logoNotes": "Supplied as an SVG on deep green #14352B. Left: a brass balance (a centre post with a small diamond finial, a straight beam, two shallow pans on three cords each) inside a thin brass ring. Right: the wordmark, Arabic «قسطاس» above the Latin QISTAS in spaced capitals, with LAW FIRM below in smaller capitals. The ring, the post and the beam are separable parts; the diamond finial is the focal element.",
+  "languages": { "primary": "ar", "secondary": "en" },
+  "look": "deep green (#14352B) and brushed brass (#B8934A) on warm stone (#ECE7DD); quiet, exact, expensive-looking; no gold glitter, no blue, no stock-photo gavels",
+  "positioningHint": "«قسطاس» is the just balance: a firm that weighs every clause before it advises, and tells the client plainly where the weight lies. Measured, never theatrical: no promises of outcomes.",
+  "schemaType": "LegalService",
+  "legalPages": "privacy policy, legal disclaimer (no attorney-client relationship from the website)",
+  "markHint": "the ring as a thin raised brass frame; the post and beam as one bevelled brass piece standing proud of the green field; the pans hung slightly lower in depth so they catch a rim light; the diamond finial highest and polished",
+  "bumperConcept": "open on a macro of brushed brass under one travelling light; the beam settles onto the post and finds its level with one slow, damped tilt (no bounce); the pans arrive on their cords; the ring closes around the balance; the diamond catches a single glint; the camera eases back as the Arabic wordmark resolves, then the Latin; hold 2 seconds on a frame that matches the supplied artwork.",
+  "providers": ["treg", "fal", "ElevenLabs direct (voice, sound effects)"],
+  "video": { "width": 1280, "height": 720, "fps": 30 },
+  "stills": { "master": true },
+  "render": { "cloud": "auto", "localMinutes": 25, "runpodCapUsd": 5, "maxPods": 2, "localGpu": "the local NVIDIA GPU" },
+  "caps": { "imagesUsd": 8, "videoUsd": 30, "voiceUsd": 5, "soundUsd": 3 }
+}

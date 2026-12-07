@@ -1,0 +1,37 @@
+{
+  "_status": "Example of the file the user sends later: the same JSON shape as dummy-facts.json, filled with the company's real values. Still fictional here, so the swap tooling can be tried on this example.",
+
+  "legal_form": "SAS",
+
+  "founded": 2007,
+  "headcount": 61,
+  "site_teams": 8,
+  "projects_delivered": 152,
+  "built_area_m2": 196500,
+
+  "hq": {
+    "street": "40 avenue du Modèle",
+    "postcode": "00000",
+    "city": "Ville-Modèle",
+    "country": "France"
+  },
+  "phone": "+1 555 0142",
+  "mobile_whatsapp": "+1 555 0143",
+  "email": "bonjour@orme-construction.example",
+  "website": "orme-construction.example",
+
+  "legal": {
+    "company_number": "000 000 000 00000",
+    "trade_register": "RCS 000 000 000",
+    "vat": "FR00 000000000",
+    "share_capital_eur": 0,
+    "publication_director": "Le Président de la société",
+    "host": "Netlify, Inc."
+  },
+
+  "services": [
+    { "key": "new_build", "fr": "Construction neuve", "en": "New build", "ar": "البناء الجديد" },
+    { "key": "structural", "fr": "Gros œuvre", "en": "Structural works", "ar": "الأعمال الإنشائية" },
+    { "key": "renovation", "fr": "Réhabilitation et rénovation", "en": "Refurbishment and renovation", "ar": "إعادة التأهيل والترميم" }
+  ]
+}

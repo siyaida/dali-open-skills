@@ -1,0 +1,11 @@
+Design the logo symbol for MAISON NADI, a French fragrance house making scented home textiles. Draw the symbol only, with no words.
+
+The symbol is built from exactly three separate pieces stacked on one vertical axis, with perfect left-right mirror symmetry:
+1. At the top, a dome: a thick half-ring, open at the bottom, like an arch, with flat ends that stop on a common horizontal line.
+2. At the bottom, a bowl: a wider thick half-ring, open at the top, like a basin, a little larger than the dome.
+3. In the gap between them, a single dew drop: round at the bottom, pointed at the top, hanging in the centre and touching neither arc.
+A thin, even white gap separates every piece. The dome and the bowl never touch.
+
+It is a logo built to be played with: the dome and the bowl can part like curtains and close again, the drop can fall out of the gap, and the pieces can tile into a woven repeat.
+
+Style: a flat vector logo by a world-class identity studio, geometric and perfectly precise, built from true circles and straight lines. Pure solid black on a pure white background. No gradients, no shadows, no texture, no 3D, no mockup, no frame, no letters or text anywhere. Heavy, confident weight that works at 16 pixels. Centered, with generous empty margin on all sides. Square format.

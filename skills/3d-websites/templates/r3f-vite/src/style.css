@@ -1,0 +1,126 @@
+/* Lumora tokens (fictional brand) */
+:root {
+  --ink: #11141b;
+  --paper: #f6f4ef;
+  --signal: #5b8cff;
+  --ember: #f2b84b;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font);
+  line-height: 1.6;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  padding: 0.5rem 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  z-index: 10;
+}
+.skip-link:focus { top: 1rem; }
+
+:focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; }
+
+.site-header {
+  position: absolute;
+  inset: 0 0 auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem clamp(1rem, 4vw, 3rem);
+  z-index: 2;
+}
+.brand { display: flex; gap: 0.6rem; align-items: center; color: inherit; text-decoration: none; font-weight: 700; }
+.site-header nav { display: flex; gap: 1.25rem; }
+.site-header nav a { color: inherit; text-decoration: none; }
+.site-header nav a:hover { text-decoration: underline; }
+
+/* Hero: the gradient below is the poster. It is what people see before the
+   3D module loads, when it fails, and on devices with neither WebGPU nor WebGL2. */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  align-items: center;
+  padding: 6rem clamp(1rem, 6vw, 5rem) 4rem;
+  overflow: hidden;
+  background:
+    radial-gradient(40rem 30rem at 75% 50%, rgb(91 140 255 / 0.35), transparent 70%),
+    radial-gradient(20rem 16rem at 80% 65%, rgb(242 184 75 / 0.25), transparent 70%),
+    var(--ink);
+}
+#scene-root {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0;
+  transition: opacity 600ms ease;
+}
+.is-3d-ready #scene-root { opacity: 1; }
+.no-3d #scene-root { display: none; }
+
+/* Scrim keeps the copy readable whatever the scene draws behind it. */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(17 20 27 / 0.85) 0%, rgb(17 20 27 / 0.2) 60%, transparent 100%);
+  pointer-events: none;
+}
+.hero-copy { position: relative; z-index: 1; max-width: 36rem; }
+.eyebrow { color: var(--ember); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem; margin: 0; }
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; margin: 0.4rem 0 1rem; letter-spacing: -0.02em; }
+.lede { font-size: clamp(1.05rem, 2vw, 1.3rem); max-width: 32rem; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.button {
+  display: inline-block;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  background: var(--signal);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button--ghost { background: transparent; color: var(--paper); border: 2px solid var(--paper); }
+
+.panel {
+  min-height: 80vh;
+  padding: 6rem clamp(1rem, 6vw, 5rem);
+  max-width: 60rem;
+}
+.panel h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0 0 1rem; }
+.panel a { color: var(--signal); }
+
+.site-footer { padding: 2rem clamp(1rem, 6vw, 5rem); opacity: 0.8; font-size: 0.9rem; }
+
+.debug {
+  position: fixed;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: rgb(0 0 0 / 0.75);
+  font: 12px/1.4 ui-monospace, monospace;
+  white-space: pre;
+  z-index: 20;
+}
+
+@media (max-width: 720px) {
+  .site-header nav { display: none; }
+  .hero::after { background: linear-gradient(180deg, rgb(17 20 27 / 0.9) 0%, rgb(17 20 27 / 0.5) 55%, transparent 100%); }
+  .hero { align-items: start; padding-top: 7rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #scene-root { transition: none; }
+}

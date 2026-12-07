@@ -1,0 +1,55 @@
+{
+  "_note": "Example shape only: two entries and one rejected take. No image files ship with this example.",
+  "images": [
+    {
+      "id": "hero-brass-left",
+      "files": {
+        "original": "originals/hero-brass-left.png",
+        "full": "full/hero-brass-left.jpg",
+        "webp": "webp/hero-brass-left.webp",
+        "webp1280": "webp/1280/hero-brass-left.webp",
+        "video": "video/hero-brass-left-1280x720.png"
+      },
+      "purpose": "website hero background; profile cover plate",
+      "aspect": "16:9",
+      "maps_to": "website.hero",
+      "negative_space": "right",
+      "generic_place": false,
+      "prompt": "macro of a brushed brass beam resting on a dark green lacquered surface, one soft travelling light, shallow depth of field, clean negative space on the right, no text, no logo",
+      "provider": "treg",
+      "model": "Gemini 3 Pro Image",
+      "usd": 0.03,
+      "alt": {
+        "ar": "حافة نحاسية مصقولة على سطح أخضر داكن تحت ضوء خافت.",
+        "en": "A brushed brass edge on a dark green surface under soft light."
+      }
+    },
+    {
+      "id": "office-interior-generic",
+      "files": {
+        "original": "originals/office-interior-generic.png",
+        "full": "full/office-interior-generic.jpg",
+        "webp": "webp/office-interior-generic.webp",
+        "webp1280": "webp/1280/office-interior-generic.webp",
+        "video": "video/office-interior-generic-1280x720.png"
+      },
+      "purpose": "film beat 2 first frame; about page plate",
+      "aspect": "16:9",
+      "maps_to": "film.beats[1]",
+      "negative_space": "left",
+      "generic_place": true,
+      "prompt": "quiet meeting room with stone walls and a long dark green table, papers and a fountain pen, late afternoon light, no people, no text, no logo",
+      "provider": "treg",
+      "model": "Gemini 3 Pro Image",
+      "usd": 0.03,
+      "alt": {
+        "ar": "قاعة اجتماعات هادئة بجدران حجرية وطاولة خضراء طويلة.",
+        "en": "A quiet meeting room with stone walls and a long green table."
+      }
+    }
+  ],
+  "rejected": [
+    { "id": "hero-brass-right-take1", "reason": "fake engraved text on the beam" }
+  ],
+  "grade": { "method": "one chroma-only grade over the whole series", "off_palette_before_max": 0.41, "off_palette_after_max": 0.014 }
+}

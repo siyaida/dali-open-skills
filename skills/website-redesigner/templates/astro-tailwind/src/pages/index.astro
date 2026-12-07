@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro'
+import Placeholder from '../components/Placeholder.astro'
+import { site, services, projects, stats } from '../data/site.js'
+
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'GeneralContractor',
+  name: site.name,
+  legalName: site.legalName,
+  url: site.url,
+  telephone: site.phone,
+  email: site.email,
+  logo: new URL('/favicon.svg', site.url).toString(),
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: site.address.street,
+    addressLocality: site.address.locality,
+    postalCode: site.address.postalCode,
+    addressCountry: site.address.country,
+  },
+}
+---
+<Base title={site.name} jsonld={jsonld}>
+  <section class="bg-graphite text-paper">
+    <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 md:grid-cols-2 md:py-24">
+      <div>
+        <p class="font-semibold uppercase tracking-widest text-safety">General contractor</p>
+        <h1 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">{site.tagline}</h1>
+        <p class="mt-5 max-w-prose text-lg text-concrete">{site.description}</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="/contact/" class="inline-flex min-h-12 items-center rounded-md bg-safety px-6 font-semibold text-graphite hover:bg-safety/90">Request a quote</a>
+          <a href="/projects/" class="inline-flex min-h-12 items-center rounded-md border-2 border-paper px-6 font-semibold hover:bg-paper hover:text-graphite">See our projects</a>
+        </div>
+      </div>
+      <Placeholder label="Site manager on a concrete deck at sunrise" ratio="4 / 3" source="/images/hero-chantier.svg" />
+    </div>
+  </section>
+
+  <section aria-label="Key figures" class="border-b border-graphite/10">
+    <dl class="mx-auto grid max-w-6xl gap-6 px-4 py-10 sm:grid-cols-3 sm:px-6">
+      {stats.map((s) => (
+        <div>
+          <dt class="text-sm text-graphite/75">{s.label}</dt>
+          <dd class="text-3xl font-extrabold">{s.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6" aria-labelledby="services-title">
+    <h2 id="services-title" class="text-3xl font-bold">What we build</h2>
+    <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {services.map((s) => (
+        <li class="rounded-lg border border-graphite/10 bg-white p-6">
+          <h3 class="text-lg font-semibold">{s.title}</h3>
+          <p class="mt-2 text-graphite/80">{s.text}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-8"><a class="font-semibold text-safety-ink underline" href="/services/">All services</a></p>
+  </section>
+
+  <section class="bg-concrete/40" aria-labelledby="projects-title">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <h2 id="projects-title" class="text-3xl font-bold">Recent projects</h2>
+      <ul class="mt-8 grid gap-8 md:grid-cols-3">
+        {projects.map((p) => (
+          <li>
+            <Placeholder label={p.title} ratio="3 / 2" source={p.source} />
+            <h3 class="mt-3 font-semibold">{p.title}</h3>
+            <p class="text-graphite/80">{p.year} · {p.scope}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

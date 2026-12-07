@@ -1,0 +1,77 @@
+{
+  "_note": "مثال مختصر. مسارات المفاتيح نفسها في copy.fr.json وcopy.en.json. بيانات مؤقتة: انظر 00-source/dummy-facts.json وfacts-map.json.",
+  "brand": {
+    "name": "أورم للإنشاءات",
+    "tagline": "نبني بإتقان.",
+    "promise": "هدف واضح نحدده معك، ونلتزم به وصلةً بعد وصلة.",
+    "to_confirm": [
+      { "key": "brand.name", "basis": "الاسم العربي من صياغتنا" },
+      { "key": "brand.tagline", "basis": "من صياغة وكيل النصوص" }
+    ]
+  },
+  "profile": {
+    "about": {
+      "heading": "من نحن",
+      "lead": "منذ عام 2009 تبني أورم للإنشاءات وتنفّذ الهياكل وترمّم، بفريق من 58 شخصًا وسبعة فرق في المواقع.",
+      "facts": [
+        { "label": "سنة التأسيس", "value": "2009" },
+        { "label": "مشاريع منجزة", "value": "140" },
+        { "label": "مساحات مبنية", "value": "185,000 م²" }
+      ]
+    },
+    "services": {
+      "heading": "أربعة تخصصات، وفريق واحد",
+      "items": [
+        { "id": "new_build", "name": "البناء الجديد" },
+        { "id": "structural", "name": "الأعمال الإنشائية" },
+        { "id": "renovation", "name": "إعادة التأهيل والترميم" },
+        { "id": "energy_retrofit", "name": "التجديد الطاقي" }
+      ]
+    },
+    "projects": {
+      "heading": "مشاريع مختارة",
+      "note": "الصور لاحقًا: لوحات مرسومة، وليست صورًا مولَّدة أبدًا.",
+      "items": [
+        { "title": "مجمّع سكني من 42 وحدة", "meta": "Ville-Exemple · 2023 · 3,100 م²" },
+        { "title": "تجديد طاقي لمبنى مشترك الملكية", "meta": "Ville-Exemple · 2024 · 120 وحدة" }
+      ]
+    },
+    "contact": {
+      "heading": "تواصل معنا",
+      "phone": "+1 555 0102",
+      "email": "contact@orme-construction.example",
+      "web": "orme-construction.example",
+      "hours": "من الاثنين إلى الجمعة، 8:00 – 18:00"
+    },
+    "location": {
+      "heading": "المقر",
+      "address_lines": ["12 rue de l'Exemple", "00000 Ville-Exemple"],
+      "map_note": "خريطة تخطيطية على مستوى المدينة، بلا رابط خرائط حتى يتأكد العنوان."
+    }
+  },
+  "website": {
+    "hero": {
+      "headline": "نبني بإتقان.",
+      "subhead": "بناء جديد، وأعمال إنشائية، وترميم: هدف نحدده معك، ثم نلتزم به."
+    },
+    "legal": {
+      "heading": "البيانات القانونية",
+      "lines": [
+        "Orme Construction، شركة مساهمة مبسطة (SAS) برأس مال 0 يورو",
+        "RCS 000 000 000 · SIRET 000 000 000 00000 · TVA FR00 000000000",
+        "المقر: 12 rue de l'Exemple, 00000 Ville-Exemple",
+        "مدير النشر: Le Président de la société",
+        "الاستضافة: to be supplied"
+      ]
+    }
+  },
+  "film": {
+    "beats": [
+      { "time": "0-8", "vo": "كل بناء يبدأ بهدف واضح.", "title": "هدف واضح" },
+      { "time": "8-17", "vo": "نحدده معك. نرسمه، ونحسب كلفته، ونضع جدوله.", "title": "نحدده معك" },
+      { "time": "17-27", "vo": "ثم نلتزم به، وصلةً بعد وصلة، حتى التسليم.", "title": "نلتزم به" }
+    ],
+    "drop_first": "نرسمه، ونحسب كلفته، ونضع جدوله.",
+    "closing": "أورم للإنشاءات. نبني بإتقان."
+  }
+}
