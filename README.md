@@ -232,7 +232,7 @@ read the same prompt files.
 Captured on a local machine from this repository's own examples. No retouching.
 
 <img src="assets/readme/proof/maison-nadi-scroll.webp" width="100%" alt="Scrolling through the Maison Nadi example site: a fragrance-for-linen story told in full-screen beats">
-<p align="center"><sub><b>product-to-cinematic-site</b>&nbsp;·&nbsp;the Maison Nadi example, built from <a href="skills/product-to-cinematic-site/examples/maison-nadi/"><code>examples/maison-nadi</code></a> and scrolled in Chromium</sub></p>
+<p align="center"><sub><b>product-to-cinematic-site</b>&nbsp;·&nbsp;the Maison Nadi example, built from <a href="skills/product-to-cinematic-site/examples/maison-nadi/"><code>examples/maison-nadi</code></a> and scrolled in Chromium.<br>The two film beats show labelled placeholders: the example ships without its paid video frames.</sub></p>
 
 <table>
 <tr>
@@ -242,7 +242,7 @@ Captured on a local machine from this repository's own examples. No retouching.
 </td>
 <td width="50%" valign="top">
 <img src="assets/readme/proof/seo-audit-terminal.svg" width="100%" alt="Terminal output of seo-geo-audit run against the local Maison Nadi build">
-<br><sub><b>seo-geo-audit</b>&nbsp;·&nbsp;a real audit of the local Maison Nadi build</sub>
+<br><sub><b>seo-geo-audit</b>&nbsp;·&nbsp;a real audit of that same local build: 40 pass, 10 warn, 6 fail (the demo is <code>noindex</code> on purpose)</sub>
 </td>
 </tr>
 </table>
@@ -251,20 +251,7 @@ Captured on a local machine from this repository's own examples. No retouching.
 
 ## How every skill behaves
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#11141B", "primaryTextColor": "#F6F4EF", "primaryBorderColor": "#5B8CFF", "lineColor": "#F2B84B", "secondaryColor": "#11141B", "tertiaryColor": "#11141B", "edgeLabelBackground": "#0B0D12", "fontFamily": "Inter, Segoe UI, Helvetica, sans-serif", "fontSize": "15px"}}}%%
-flowchart LR
-    A(["You ask<br/>in plain words"]) --> B["Free pass first<br/>dry run · animatic · preview"]
-    B --> C{"Costs<br/>money?"}
-    C -- yes --> D["Spending cap<br/>and your yes"]
-    C -- no --> E
-    D --> E["Builds with checkpoints<br/>never bills twice"]
-    E --> F{"Leaves your<br/>machine?"}
-    F -- yes --> G["Stops for<br/>your yes"]
-    F -- no --> H
-    G --> H["Checks its own work<br/>looks · levels · tests"]
-    H --> I(["Delivered with<br/>the real costs"])
-```
+<img src="assets/readme/behaviour.svg" width="100%" alt="How every skill runs: you ask; it asks back only what is missing; a free pass first; a gate before any paid step; builds from checkpoints; checks its own work; a gate before anything leaves your machine; delivered with the real time and costs">
 
 - **Pilot before you pay.** Skills that call paid APIs ask for a spending cap first, run a free dry run or
   animatic, report spend as they go, and resume from checkpoints instead of re-billing.
