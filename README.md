@@ -126,5 +126,5 @@ pip install pyyaml && python scripts/validate_skills.py
 
 ## Licence and author
 
-[MIT](LICENSE). Made by Dali Belajouza. The skills come from client and product work at
-[SiyadaTech](https://siyadatech.com); the examples are fictional and no client material is included.
+[MIT](LICENSE). Made by Dali Belajouza. The skills come from real client and product work; the
+examples are fictional and no client material is included.
