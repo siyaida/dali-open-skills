@@ -33,7 +33,9 @@ claude plugin validate .                   # optional: Claude Code's own manifes
 ```
 
 New skills must also be added to a plugin in `.claude-plugin/marketplace.json` and to the catalogue in
-the root `README.md`.
+the root `README.md`. The catalogue shows a card for each skill: a 720×480 WebP in `assets/readme/cards/`,
+in the same miniature-diorama style (a scene on a dark walnut plinth, no text or logos). If you can't make
+one, say so in the pull request and the maintainer will add it.
 
 ## Reporting a stale skill
 
